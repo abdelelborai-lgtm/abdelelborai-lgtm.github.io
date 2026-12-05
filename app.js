@@ -12,12 +12,12 @@
     r.addEventListener('input',set); set();
   });
   // lightbox
-  var figs=[].slice.call(document.querySelectorAll('.gal figure img,.variants figure img,.proof img,.cm-fig img,.hscroll img'));
+  var figs=[].slice.call(document.querySelectorAll('.gal figure img,.variants figure img,.proof img,.cm-fig img,.hscroll img,.lp-shot img'));
   var lb=document.getElementById('lb'), im=lb.querySelector('img'), cap=lb.querySelector('.lbcap'), i=0, last=null;
   function show(n){i=(n+figs.length)%figs.length; im.src=figs[i].src; im.alt=figs[i].alt; cap.textContent=figs[i].alt}
   figs.forEach(function(f,n){f.parentNode.tabIndex=0; f.parentNode.setAttribute('role','button'); f.parentNode.setAttribute('aria-label','Enlarge: '+f.alt);
     var open=function(){last=f.parentNode; show(n); lb.classList.add('open'); lb.querySelector('.x').focus()};
-    f.parentNode.addEventListener('click',open);
+    f.parentNode.addEventListener('click',function(e){e.preventDefault();open()});
     f.parentNode.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
   });
   function close(){lb.classList.remove('open'); if(last) last.focus()}
@@ -34,7 +34,7 @@
 
 (function(){
   var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var FINE=window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  var FINE=false;
   var nav=document.querySelector('.nav');
   // mobile menu
   var mb=document.querySelector('.menu-btn');
@@ -66,7 +66,7 @@
     if(sa)sa.style.transform='rotate(3deg) translate('+((x-.5)*-22)+'px,'+((y-.5)*-16)+'px)';
     if(sb)sb.style.transform='rotate(-5deg) translate('+((x-.5)*26)+'px,'+((y-.5)*18)+'px)';})}
   // reveal
-  var sel='.xcard,.pcard,.lstep,.wins li,.ba-home,.phero-kpis .mini-stat,.auto,.band-grid>div,.cm-fig,.dojo-card,.logo-row,.hs-head,.stat,.disc>div,.case,.ba-case,.build,.mb-row,.mini-stat,.deliv>div,.cycle>div,.mgmt>div,.flow>div,.tgroup,.job,.edu>div,.reel,.org .node,.engine .src,.engine .hub,.engine .out>div,.bench>div,.quote,.serp,.ai-cite,.c-row,.c-img,.tw-top>div:first-child,.label,.note,.stage';
+  var sel='.auto,.band-grid>div,.cm-fig,.dojo-card,.logo-row,.hs-head,.stat,.disc>div,.case,.ba-case,.build,.mb-row,.mini-stat,.deliv>div,.cycle>div,.mgmt>div,.flow>div,.tgroup,.job,.edu>div,.reel,.org .node,.engine .src,.engine .hub,.engine .out>div,.bench>div,.quote,.serp,.ai-cite,.c-row,.c-img,.tw-top>div:first-child,.label,.note,.stage';
   var els=[].slice.call(document.querySelectorAll(sel));
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px',threshold:.08});
   var groups=new Map();
@@ -81,7 +81,7 @@
   var co=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){countUp(e.target);co.unobserve(e.target)}})},{threshold:.6});
   document.querySelectorAll('.stat .n,.kpi b,.mini-stat .big,.result .big,.band .bn,.dojo-txt .big').forEach(function(el){co.observe(el)});
   // spotlight + tilt cards
-  var cards=[].slice.call(document.querySelectorAll('.lstep,.pcard,.auto,.build,.mini-stat,.tgroup,.stage,.deliv>div,.cycle>div,.disc>div,.card,.ai-cite,.board,.kpi'));
+  var cards=[].slice.call(document.querySelectorAll('.auto,.build,.mini-stat,.tgroup,.stage,.deliv>div,.cycle>div,.disc>div,.card,.ai-cite,.board,.kpi'));
   cards.forEach(function(c){c.classList.add('glow')});
   if(FINE){
     document.addEventListener('mousemove',function(e){var c=e.target.closest&&e.target.closest('.glow');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')},{passive:true});
@@ -98,7 +98,6 @@
       if(t.closest('.ba')){cur.classList.add('big');cur.textContent='Drag'}
       else if(t.closest('.hscroll')){cur.classList.add('big');cur.textContent='Drag'}
       else if(t.closest('.gal figure,.variants figure,.proof,.cm-fig')){cur.classList.add('big');cur.textContent='View'}
-      else if(t.closest('.xcard,.pcard,.pcap')){cur.classList.add('big');cur.textContent='Open'}
       else if(t.closest('.reel')){cur.classList.add('big');cur.textContent='Play'}
       else if(t.closest('a,button,input,label')){cur.classList.add('link')}},{passive:true});
     document.addEventListener('mouseleave',function(){cur.classList.remove('on')});
