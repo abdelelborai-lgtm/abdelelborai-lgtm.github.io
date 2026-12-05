@@ -23,6 +23,6 @@ Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact
 - Content: one reel with 3,000 EGP behind it reached 320K views (Dojo Complex, July 2023)
 
 ## Landing page case studies
-- Transworld GCC seller consultation page: built in HubSpot, qualifies owners by years in business, revenue, location and headcount before the first call
+- Transworld GCC seller consultation page (Google Ads landing page, HubSpot): 74 form submissions, May 2 to June 5, 2025, from 73 contacts all sourced as Paid Search; 11 became leads and 2 became customers; 60 submissions in May 2025 on 505 page views. The form qualifies owners by years in business, revenue, location and headcount before the first call
 - Monglish English enrollment page: Google and LinkedIn campaigns for Egypt and the GCC
 - Digital Bunker 365 free IT assessment page: one offer, one booking action
