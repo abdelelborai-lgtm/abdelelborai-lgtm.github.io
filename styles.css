@@ -985,6 +985,18 @@ table.kw,table.audit{width:100%;border-collapse:collapse;font-size:14px;min-widt
 @media (max-width:800px){.lp-jump{flex-wrap:nowrap;overflow-x:auto;gap:6px}.lp-jump a{white-space:nowrap;padding:8px 10px;font-size:13px}.lp-tw-grid{grid-template-columns:minmax(0,1fr)}.lp-flow li{flex:1 1 100%;clip-path:none;padding-right:14px;margin:0 0 -2px}}
 @media (prefers-reduced-motion:reduce){.lp-shot img,.lp-jump a,.lp-plus::after{transition:none}.lp-shot a:hover img{transform:none}}
 
+#product-shoot{background:#F5F3EE}
+.ps-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:34px}
+.ps-card{margin:0;border:2px solid #0E0E0E;background:#fff}
+.ps-img{overflow:hidden;aspect-ratio:1080/1438;background:#EAE6DD}
+.ps-img a{display:block;height:100%;cursor:zoom-in}
+.ps-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.ps-img a:hover img{transform:scale(1.03)}
+.ps-card figcaption{padding:12px 14px 14px;border-top:2px solid #0E0E0E}
+.ps-card figcaption b{display:block;font-weight:900;font-size:15px;color:#1E3BEB;text-transform:uppercase;letter-spacing:.02em}
+.ps-card figcaption span{display:block;margin-top:3px;font-size:14px;color:#0E0E0E}
+@media (max-width:900px){.ps-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+
 /* ===== New theme: bold, light, blue + orange + black ===== */
 body{background:var(--bg);color:var(--bone);font-family:var(--body);font-size:17px}
 h1,h2,h3{font-family:var(--display);font-weight:900;font-stretch:115%;letter-spacing:-.015em;line-height:.98}
