@@ -1094,3 +1094,7 @@ footer span{color:#FFFFFF}
 .rf-gal figcaption{position:absolute;left:8px;bottom:8px;font-weight:800;font-size:11px;letter-spacing:.03em;text-transform:uppercase;background:#fff;color:#0E0E0E;padding:4px 8px;border:2px solid #0E0E0E}
 @media (max-width:900px){.rf-gal{grid-template-columns:repeat(2,minmax(0,1fr))}.rf-strip{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}}
 @media (max-width:480px){.rf-strip figure{border-width:1px}.rf-gal figcaption{font-size:10px;padding:3px 6px}}
+.rf-io{font-size:14px;margin:0 0 12px}
+.rf-in{margin-top:36px}
+.rf-strip{margin-top:0}
+.rf-out-l{margin:36px 0 12px}
