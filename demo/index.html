@@ -162,6 +162,8 @@ p{margin:0}
 .c .im.ty{background:var(--ink);color:var(--paper);display:grid;place-content:center;text-align:center;padding:20px}
 .c .im.ty b{font-family:var(--d);font-weight:900;font-size:clamp(64px,7vw,108px);letter-spacing:-.06em;line-height:.85}
 .c .im.ty small{margin-top:12px;color:#BDB8AF}
+.c .im.ty.l{background:#E6E2D9;color:var(--ink)}
+.c .im.ty.l small{color:var(--mute)}
 .c .num{position:absolute;right:12px;top:12px;background:var(--paper);color:var(--ink);font-family:var(--d);font-weight:800;font-size:19px;letter-spacing:-.03em;padding:5px 10px;transition:opacity .3s}
 .c .tag{position:absolute;left:12px;top:12px;background:var(--ink);color:var(--paper);padding:5px 9px;font-size:10px}
 .c .d{font-size:15px;line-height:1.45}
@@ -361,7 +363,7 @@ p{margin:0}
       </a>
 
       <a class="c" data-k="seo" href="../seo.html">
-        <div class="im"><img src="../img/seo-audit.webp" alt="SEO audit dashboard" loading="lazy" decoding="async"><span class="num">26 to 10.9</span><p class="d">One content and technical sprint moved the average Google position from 26.0 to 10.9 in five weeks. Weekly impressions up 1.7x.<br><span>Open case &rarr;</span></p></div>
+        <div class="im ty l"><b>10.9</b><small class="lbl">Avg. Google position, from 26.0 in 5 weeks</small><p class="d">One content and technical sprint on the company site, with weekly impressions up 1.7x. Organic clicks rose 73% in two weeks in November.<br><span>Open case &rarr;</span></p></div>
         <div class="meta"><h3>Five-week ranking sprint</h3><p class="lbl m">SEO / M&amp;A advisory, GCC</p></div>
       </a>
       <a class="c" data-k="seo" href="../seo.html">
@@ -378,7 +380,7 @@ p{margin:0}
         <div class="meta"><h3>Lead scoring and handoff</h3><p class="lbl m">Email &amp; CRM / HubSpot</p></div>
       </a>
       <a class="c" data-k="crm" href="../email-crm.html">
-        <div class="im ty"><b>25</b><small class="lbl">Red flags in one checklist</small><p class="d">A "25 Red Flags" due diligence checklist that opens a nurture sequence for buyers evaluating an acquisition.<br><span>Open case &rarr;</span></p></div>
+        <div class="im ty l"><b>25</b><small class="lbl">Red flags in one checklist</small><p class="d">A "25 Red Flags" due diligence checklist that opens a nurture sequence for buyers evaluating an acquisition.<br><span>Open case &rarr;</span></p></div>
         <div class="meta"><h3>Due diligence lead magnet</h3><p class="lbl m">Email &amp; CRM / Nurture</p></div>
       </a>
 
@@ -387,7 +389,7 @@ p{margin:0}
         <div class="meta"><h3>Outbound that runs daily</h3><p class="lbl m">AI automation / Apollo, Instantly</p></div>
       </a>
       <a class="c" data-k="auto" href="../ai-automation.html">
-        <div class="im ty"><b>5</b><small class="lbl">Systems on one AI agent</small><p class="d">Wired into Strapi, Search Console, GA4, HubSpot and SE Ranking. It audits pages and writes drafts. I review and publish.<br><span>Open case &rarr;</span></p></div>
+        <div class="im ty l"><b>5</b><small class="lbl">Systems on one AI agent</small><p class="d">Wired into Strapi, Search Console, GA4, HubSpot and SE Ranking. It audits pages and writes drafts. I review and publish.<br><span>Open case &rarr;</span></p></div>
         <div class="meta"><h3>SEO agent</h3><p class="lbl m">AI automation / n8n, agents</p></div>
       </a>
 
@@ -551,7 +553,7 @@ p{margin:0}
   var R=[
     {k:'lead',s:'Leadership',n:'+42%',t:'Pipeline in 6 months',cap:'Qualified pipeline in 6 months at Transworld GCC.',img:'ksa-city',ip:'I build the team, the system and the pipeline: two SDRs, content and SEO, a weekly CEO report and a Saudi market entry.',pg:'../leadership.html',pl:'Leadership page'},
     {k:'ads',s:'Paid ads',n:'4.2x',t:'Avg. ROAS, Meta and Google',cap:'Average ROAS on Meta and Google, with $20K+ a month managed.',img:'boiler-overview',ip:'$20K+ a month across Meta, Google and LinkedIn, judged on cost per qualified lead and how many leads become customers.',pg:'../media-buying.html',pl:'Media buying page'},
-    {k:'seo',s:'SEO',n:'10.9',t:'Avg. Google position, from 26',cap:'Average Google position, up from 26.0 in five weeks.',img:'seo-audit',ip:'Technical SEO, content built for answer engines and tracking that ties search traffic to leads.',pg:'../seo.html',pl:'SEO page'},
+    {k:'seo',s:'SEO',n:'10.9',t:'Avg. Google position, from 26',cap:'Average Google position, up from 26.0 in five weeks.',img:'lp-tw-hero',ip:'Technical SEO, content built for answer engines and tracking that ties search traffic to leads.',pg:'../seo.html',pl:'SEO page'},
     {k:'crm',s:'Email & CRM',n:'+31%',t:'SQL conversion',cap:'SQL conversion after lead scoring and a clean sales handoff.',img:'lp-tw-form',ip:'HubSpot as the system of record. Every lead gets a source, a score, a sequence and an owner.',pg:'../email-crm.html',pl:'Email and CRM page'},
     {k:'auto',s:'Automation',n:'80%+',t:'Seller leads from outbound',cap:'Seller leads from automated cold outbound.',img:'',ip:'AI agents, HubSpot, n8n and Zapier wired into SEO, lead routing and outbound, so a small team ships like a bigger one.',pg:'../ai-automation.html',pl:'AI automation page'},
     {k:'content',s:'Content',n:'320K',t:'Views on one reel',cap:'Views on one reel with a 3,000 EGP budget.',img:'dojo',ip:'Concept, shoot, edit and post, in Arabic and English. Eight years on real sets.',pg:'../content.html',pl:'Content page'},
