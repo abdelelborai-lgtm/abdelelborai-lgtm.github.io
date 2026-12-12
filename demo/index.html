@@ -110,7 +110,7 @@ p{margin:0}
 .roles .ar{position:absolute;right:14px;top:16px;font-family:var(--d);font-weight:800;opacity:0;transform:translate(-6px,6px);transition:opacity .3s,transform .3s}
 .roles a:hover .ar{opacity:1;transform:none}
 @media (max-width:1100px){.hg{grid-template-columns:1fr}.pc{min-height:0;aspect-ratio:16/11}.roles{grid-template-columns:repeat(4,1fr)}}
-@media (max-width:640px){.pc{aspect-ratio:4/5}.roles{grid-template-columns:1fr 1fr}.roles a:last-child{grid-column:span 2}}
+@media (max-width:640px){.pick .ph p:last-child{display:none}.pc{aspect-ratio:4/5}.roles{grid-template-columns:1fr 1fr}.roles a:last-child{grid-column:span 2}}
 
 /* image band */
 .band{display:flex;gap:10px;padding:0 10px;height:clamp(320px,44vw,620px)}
@@ -330,7 +330,7 @@ p{margin:0}
   <div class="wrap">
     <div class="sh rv">
       <div><p class="lbl m">Proof by skill</p><h2>The work,<br>with the numbers.</h2></div>
-      <p>Filter by the skill you need and hover a case to see what I did. Each skill page has the full screenshots.</p>
+      <p>Filter by the skill you need. Each case shows what I did and opens a page with the full screenshots.</p>
     </div>
     <div class="flt" role="toolbar" aria-label="Filter the work by skill" data-flt></div>
     <div class="intro" data-intro><p data-ip></p><a data-ia href="#"></a></div>
@@ -610,6 +610,7 @@ p{margin:0}
     fk=k;var r=byK[k];
     $$('[data-f]').forEach(function(b){b.classList.toggle('on',b.dataset.f===k)});
     $$('.sk a').forEach(function(a){a.classList.toggle('on',a.dataset.go===k)});
+    $$('[data-f].on,.row2 .sk a.on').forEach(function(b){var box=b.closest('.flt,.row2');if(box&&box.scrollWidth>box.clientWidth)box.scrollTo({left:b.offsetLeft-24,behavior:'smooth'})});
     intro.classList.add('x');
     setTimeout(function(){
       $('[data-ip]').textContent=r?r.ip:cs.length+' cases across seven skills, from the first ad to the signed mandate. Pick a skill to narrow it down.';
