@@ -1164,3 +1164,14 @@ footer span{color:#FFFFFF}
   .rf-views{grid-template-columns:1fr}.rf-views figure.wide{grid-column:auto}
   .rf-stages li{font-size:12px;padding:5px 8px}
 }
+.rf-launch{display:block;text-decoration:none;overflow:hidden;cursor:pointer}
+.rf-launch img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;filter:saturate(.6) contrast(1.05);transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .4s}
+.rf-launch::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(10,11,14,.15),rgba(10,11,14,.85) 75%)}
+.rf-launch:hover img{transform:scale(1.04);opacity:.7}
+.rf-launch-ui{position:absolute;inset:0;z-index:1;display:grid;place-content:center;justify-items:center;gap:10px;text-align:center;color:#F2EFE8;padding:16px}
+.rf-play{width:76px;height:76px;border-radius:50%;background:var(--orange);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(255,106,43,.18);transition:transform .25s}
+.rf-play svg{margin-left:4px}
+.rf-launch:hover .rf-play{transform:scale(1.08)}
+.rf-launch-ui b{font-size:clamp(20px,2.2vw,28px);font-weight:900;font-stretch:110%}
+.rf-launch-ui small{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#A9A49B}
+@media (max-width:900px){.rf-frame.rf-launch{aspect-ratio:4/3}}
