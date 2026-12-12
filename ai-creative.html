@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261212b">
+<link rel="stylesheet" href="styles.css?v=20261212c">
 </head>
 <body class="sub">
 <div class="progress" aria-hidden="true"></div>
@@ -85,9 +85,10 @@
                 <li><b>AI tools, incl. Nano Banana</b> Studio sets, outdoor scenes, fire and food built around that render.</li>
               </ol>
             </div>
-            <div><span class="rf-k">The result</span><p>Studio, outdoor and detail shots of the same grill, from the laser-cut logo to the skewer rack and folding legs.</p></div>
+            <div><span class="rf-k">The result</span><p>Studio, outdoor and detail shots, a product presentation and an interactive 3D viewer, all true to the real grill.</p></div>
           </div>
-          <ul class="check"><li>Laser-cut logo kept</li><li>Skewer rack kept</li><li>Folding legs and handle</li><li>Studio, outdoor, detail</li></ul>
+          <ul class="check"><li>Laser-cut logo kept</li><li>Skewer rack kept</li><li>Folding legs and handle</li><li>Interactive 3D viewer</li></ul>
+          <a class="rf-jump" href="#roam-fire-3d">Try the 3D viewer &darr;</a>
         </div>
       </article>
       <div class="rf-in">
@@ -100,17 +101,84 @@
           <figure><img src="img/rf-before-5.webp" alt="Prototype photo: grill open from above" loading="lazy" decoding="async"></figure>
         </div>
       </div>
-      <p class="rf-k rf-io rf-out-l">Out: the shoot</p>
-      <div class="rf-gal">
-        <figure class="rf-hero"><img src="img/rf-forest.webp" alt="Roam&amp;Fire grill in a pine forest with steak and skewers, logo glowing" loading="lazy" decoding="async"><figcaption>Forest / steak and skewers</figcaption></figure>
-        <figure><img src="img/rf-desert-skewers.webp" alt="Roam&amp;Fire grill on desert rock with skewers and sausages" loading="lazy" decoding="async"><figcaption>Desert / mixed grill</figcaption></figure>
-        <figure><img src="img/rf-desert-table.webp" alt="Roam&amp;Fire grill on a table in the desert with kebab and flatbread" loading="lazy" decoding="async"><figcaption>Desert / table spread</figcaption></figure>
-        <figure><img src="img/rf-logo.webp" alt="Close-up of the laser-cut Roam&amp;Fire logo with fire behind it" loading="lazy" decoding="async"><figcaption>Detail / logo</figcaption></figure>
-        <figure><img src="img/rf-handle.webp" alt="Close-up of the grate and folding handle" loading="lazy" decoding="async"><figcaption>Detail / grate and handle</figcaption></figure>
-        <figure><img src="img/rf-studio-closed.webp" alt="Roam&amp;Fire grill folded and closed on dark stone" loading="lazy" decoding="async"><figcaption>Studio / packed</figcaption></figure>
-        <figure><img src="img/rf-studio-side.webp" alt="Roam&amp;Fire grill open, side view on dark stone" loading="lazy" decoding="async"><figcaption>Studio / open</figcaption></figure>
-        <figure><img src="img/rf-carry.webp" alt="Hand carrying the closed Roam&amp;Fire grill in the desert" loading="lazy" decoding="async"><figcaption>Outdoor / carry</figcaption></figure>
-        <figure><img src="img/rf-blender.webp" alt="Blender render of the Roam&amp;Fire grill from the CAD file" loading="lazy" decoding="async"><figcaption>Blender / CAD render</figcaption></figure>
+      <div class="rf-deck">
+        <div class="rf-slide rf-cover">
+          <figure class="rf-cover-img"><img src="img/rf-cover.webp" width="999" height="1250" alt="Roam&amp;Fire grill open on dark stone, three-quarter studio view" loading="lazy" decoding="async"></figure>
+          <div class="rf-cover-txt">
+            <span class="rf-rule"></span>
+            <p class="rf-kick">Roam&amp;Fire</p>
+            <h3>Built for the open fire.</h3>
+            <p class="rf-sub">Portable charcoal grill</p>
+            <div class="rf-nums">
+              <div><b>304</b><span>Stainless steel</span></div>
+              <div><b>1.5mm</b><span>Laser-cut sheet</span></div>
+              <div><b>2</b><span>Cooking levels</span></div>
+              <div><b>6</b><span>Stages to fold</span></div>
+            </div>
+          </div>
+          <span class="rf-pg">01 / 06</span>
+        </div>
+
+        <div class="rf-slide">
+          <div class="rf-hd"><span class="rf-rule"></span><h4>Every line, in full view</h4></div>
+          <div class="rf-views">
+            <figure><img src="img/rf-front34.webp" alt="Roam&amp;Fire grill, front three-quarter studio view" loading="lazy" decoding="async"><figcaption>Front three-quarter</figcaption></figure>
+            <figure><img src="img/rf-elevated.webp" alt="Roam&amp;Fire grill, elevated studio view" loading="lazy" decoding="async"><figcaption>Elevated view</figcaption></figure>
+            <figure class="wide"><img src="img/rf-side.webp" alt="Roam&amp;Fire grill, full side profile" loading="lazy" decoding="async"><figcaption>Side profile</figcaption></figure>
+          </div>
+          <span class="rf-pg">02 / 06</span>
+        </div>
+
+        <div class="rf-slide rf-3d" id="roam-fire-3d">
+          <div class="rf-hd"><span class="rf-rule"></span><h4>Turn it. Fold it. Open it.</h4></div>
+          <p class="rf-lead">An interactive 3D viewer of the grill. Drag to orbit, switch between Hologram, Dark Studio and Live Fire, or play the folding tour.</p>
+          <div class="rf-frame">
+            <iframe src="https://sites.google.com/view/roamfire3d-product/full-page-embed" title="Roam&amp;Fire interactive 3D viewer" loading="lazy" allow="fullscreen; autoplay" allowfullscreen></iframe>
+          </div>
+          <div class="rf-3d-foot">
+            <ol class="rf-stages"><li><b>01</b>Opened</li><li><b>02</b>Slide grate</li><li><b>03</b>Collapse tower</li><li><b>04</b>Fold legs</li><li><b>05</b>Lock lid</li><li><b>06</b>Closed</li></ol>
+            <a class="btn rf-btn" href="https://sites.google.com/view/roamfire3d-product/full-page-embed" target="_blank" rel="noopener">Open the 3D viewer full screen &rarr;</a>
+          </div>
+          <span class="rf-pg">03 / 06</span>
+        </div>
+
+        <div class="rf-slide">
+          <div class="rf-hd"><span class="rf-rule"></span><h4>Built into the details</h4></div>
+          <div class="rf-feats">
+            <figure><img src="img/rf-f-plate.webp" alt="Slotted stainless cooking plate" loading="lazy" decoding="async"><figcaption><b>01</b><strong>Slotted cooking plate</strong><span>Sits below the skewers, right over the coals.</span></figcaption></figure>
+            <figure><img src="img/rf-f-supports.webp" alt="Notched skewer supports on the back tower" loading="lazy" decoding="async"><figcaption><b>02</b><strong>Notched skewer supports</strong><span>Hold skewers at different heights over the fire.</span></figcaption></figure>
+            <figure><img src="img/rf-f-handle.webp" alt="Front plate handle" loading="lazy" decoding="async"><figcaption><b>03</b><strong>Front plate handle</strong><span>Slides the grate in and out.</span></figcaption></figure>
+            <figure><img src="img/rf-f-rack.webp" alt="Skewer rack loaded with kebabs above the fire" loading="lazy" decoding="async"><figcaption><b>04</b><strong>Skewer rack</strong><span>Skewers above, grill below. Both cook at once.</span></figcaption></figure>
+            <figure><img src="img/rf-f-cup.webp" alt="Grease running from the tray outlet into the side cup" loading="lazy" decoding="async"><figcaption><b>05</b><strong>Tray to cup</strong><span>Grease runs off the tray outlet into a side-mounted cup.</span></figcaption></figure>
+            <figure><img src="img/rf-logo.webp" alt="Roam&amp;Fire logo cut through the back panel" loading="lazy" decoding="async"><figcaption><b>06</b><strong>Cut-through logo</strong><span>The mark is laser-cut through the back panel, so it glows with the fire.</span></figcaption></figure>
+            <figure><img src="img/rf-f-grips.webp" alt="Wooden carry grips on the closed grill" loading="lazy" decoding="async"><figcaption><b>07</b><strong>Wooden carry grips</strong><span>Two grips on top to carry it closed.</span></figcaption></figure>
+            <figure><img src="img/rf-f-legs.webp" alt="Legs folded against the body" loading="lazy" decoding="async"><figcaption><b>08</b><strong>Folding legs</strong><span>Fold flat against the body to pack down.</span></figcaption></figure>
+          </div>
+          <span class="rf-pg">04 / 06</span>
+        </div>
+
+        <div class="rf-slide">
+          <div class="rf-hd"><span class="rf-rule"></span><h4>Take it outside</h4></div>
+          <div class="rf-gal">
+            <figure class="rf-hero"><img src="img/rf-forest.webp" alt="Roam&amp;Fire grill in a pine forest with steak and skewers" loading="lazy" decoding="async"><figcaption>Forest / steak and skewers</figcaption></figure>
+            <figure><img src="img/rf-desert-skewers.webp" alt="Roam&amp;Fire grill on desert rock with skewers and sausages" loading="lazy" decoding="async"><figcaption>Desert / mixed grill</figcaption></figure>
+            <figure><img src="img/rf-desert-table.webp" alt="Roam&amp;Fire grill on a desert table with kebab and flatbread" loading="lazy" decoding="async"><figcaption>Desert / table spread</figcaption></figure>
+            <figure><img src="img/rf-handle.webp" alt="Grate and handle close-up outdoors" loading="lazy" decoding="async"><figcaption>Detail / grate</figcaption></figure>
+            <figure><img src="img/rf-carry.webp" alt="Hand carrying the closed Roam&amp;Fire grill in the desert" loading="lazy" decoding="async"><figcaption>Outdoor / carry</figcaption></figure>
+          </div>
+          <span class="rf-pg">05 / 06</span>
+        </div>
+
+        <div class="rf-slide rf-end">
+          <div class="rf-end-txt">
+            <span class="rf-rule"></span>
+            <h3>Pack down. Head out.</h3>
+            <p class="rf-sub">Folded, locked and carried by the grips.</p>
+            <figure><img src="img/rf-closed.webp" alt="Roam&amp;Fire grill folded closed in the studio" loading="lazy" decoding="async"></figure>
+          </div>
+          <figure class="rf-end-img"><img src="img/rf-travels.webp" alt="Closed Roam&amp;Fire grill next to a fire pit in a canyon" loading="lazy" decoding="async"><figcaption>Fire travels.</figcaption></figure>
+          <span class="rf-pg">06 / 06</span>
+        </div>
       </div>
     </div>
 
@@ -300,6 +368,6 @@
   <button class="nx" type="button" aria-label="Next image">&rsaquo;</button>
   <p class="lbcap"></p>
 </div>
-<script src="app.js?v=20261212"></script>
+<script src="app.js?v=20261212c"></script>
 </body>
 </html>

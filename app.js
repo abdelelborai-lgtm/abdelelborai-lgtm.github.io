@@ -12,7 +12,7 @@
     r.addEventListener('input',set); set();
   });
   // lightbox
-  var figs=[].slice.call(document.querySelectorAll('.gal figure img,.variants figure img,.proof img,.cm-fig img,.hscroll img,.lp-shot img,.ps-img img,.rf-gal img,.rf-strip img'));
+  var figs=[].slice.call(document.querySelectorAll('.gal figure img,.variants figure img,.proof img,.cm-fig img,.hscroll img,.lp-shot img,.ps-img img,.rf-gal img,.rf-strip img,.rf-views img,.rf-feats img'));
   var lb=document.getElementById('lb'), im=lb.querySelector('img'), cap=lb.querySelector('.lbcap'), i=0, last=null;
   function show(n){i=(n+figs.length)%figs.length; im.src=figs[i].src; im.alt=figs[i].alt; cap.textContent=figs[i].alt}
   figs.forEach(function(f,n){f.parentNode.tabIndex=0; f.parentNode.setAttribute('role','button'); f.parentNode.setAttribute('aria-label','Enlarge: '+f.alt);
