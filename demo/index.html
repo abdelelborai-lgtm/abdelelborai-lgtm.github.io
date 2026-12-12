@@ -582,14 +582,14 @@ p{margin:0}
   var pc=$('[data-pc]'),ims=$('[data-ims]'),bars=$('[data-bars]'),tx=$('[data-tx]');
   ims.innerHTML=R.map(function(r){return r.img?'<img src="../img/'+r.img+'.webp" alt="" data-i="'+r.k+'" decoding="async">':'<div class="ty" data-i="'+r.k+'"></div>'}).join('');
   bars.innerHTML=R.map(function(){return '<i></i>'}).join('');
-  var cur=0,timer=null,hold=false;
+  var cur=0,timer=null,hold=false,ft=null;
   function setCard(i,instant){
     cur=i;var r=R[i];
     $$('[data-i]',ims).forEach(function(e){e.classList.toggle('on',e.dataset.i===r.k)});
     $$('i',bars).forEach(function(b,j){b.className=j<i?'done':(j===i?'run':'')});
     $$('[data-role]').forEach(function(a){a.classList.toggle('cur',a.dataset.role===r.k)});
     function fill(){$('[data-pk]').textContent=r.s;$('[data-pn]').textContent=String(i+1).padStart(2,'0')+' / 0'+R.length;$('[data-pcap]').textContent=r.cap;count($('[data-pb]'),r.n,900);tx.classList.remove('x')}
-    if(instant){fill()}else{tx.classList.add('x');setTimeout(fill,220)}
+    clearTimeout(ft);if(instant){fill()}else{tx.classList.add('x');ft=setTimeout(fill,220)}
     pc.setAttribute('href','#'+r.k);pc.dataset.go=r.k;
     schedule();
   }
