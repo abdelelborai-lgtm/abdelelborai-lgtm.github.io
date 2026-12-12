@@ -622,13 +622,13 @@ p{margin:0}
       if(show&&c.classList.contains('hide')){c.classList.remove('hide');c.classList.add('out');requestAnimationFrame(function(){requestAnimationFrame(function(){c.classList.remove('out')})})}
       else if(!show&&!c.classList.contains('hide')){c.classList.add('hide')}
     });
-    if(history.replaceState)history.replaceState(null,'',k==='all'?location.pathname:'#'+k);
+    if(history.replaceState&&(k!=='all'||byK[location.hash.slice(1)]))history.replaceState(null,'',k==='all'?location.pathname+location.search:'#'+k);
   }
   $$('[data-f]').forEach(function(b){b.addEventListener('click',function(){filter(b.dataset.f)})});
   function goTo(k){filter(k);var w=document.getElementById('work');window.scrollTo({top:w.getBoundingClientRect().top+window.scrollY-($('.nav').offsetHeight-1),behavior:reduce?'auto':'smooth'})}
   document.addEventListener('click',function(e){var a=e.target.closest('[data-go]');if(!a)return;e.preventDefault();goTo(a.dataset.go)});
-  filter('all');
-  var h=location.hash.slice(1);if(byK[h])setTimeout(function(){goTo(h)},60);
+  var h=location.hash.slice(1);
+  if(byK[h]){filter(h);setTimeout(function(){goTo(h)},80)}else{filter('all')}
 
   /* nav, progress */
   var nav=$('.nav'),prog=$('.prog');
