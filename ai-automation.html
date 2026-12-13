@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261208">
+<link rel="stylesheet" href="styles.css?v=20261213a">
 </head>
 <body class="sub">
 <div class="progress" aria-hidden="true"></div>
@@ -94,7 +94,69 @@
     </div>
 
   </div>
-</section><section id="engine"><div class="wrap"><div class="sec-head"><div><p class="eyebrow">The system it feeds</p><h2 style="margin-top:16px">One lead engine, <em>five sources.</em></h2></div><p class="lede">Every source lands in HubSpot with a source, a nurture path and an owner.</p></div><p class="label" style="margin-bottom:14px">The lead engine I run</p>
+</section><section id="agent-team" class="at-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><p class="eyebrow"><span class="at-badge"><i></i>In progress</span>Now building</p><h2 style="margin-top:16px">A team of agents. <em>One manager.</em></h2></div>
+      <p class="lede">I'm building a team of AI agents that work around the clock. A manager agent hands out the work, specialists do it, and a second agent checks every output before it comes to me for approval.</p>
+    </div>
+    <div class="at">
+      <div class="at-chart">
+        <div class="at-row"><button type="button" class="at-node at-me" data-r="me"><b>Abdel</b><span>Approves</span></button></div>
+        <span class="at-v" aria-hidden="true"></span>
+        <div class="at-row"><button type="button" class="at-node at-mgr on" data-r="mgr"><b>Manager agent</b><span>Assigns and follows up</span></button></div>
+        <span class="at-v" aria-hidden="true"></span>
+        <div class="at-kids">
+          <button type="button" class="at-node" data-r="seo"><b>SEO</b><span>Search and content</span></button>
+          <button type="button" class="at-node" data-r="social"><b>Social</b><span>Posts and calendar</span></button>
+          <button type="button" class="at-node" data-r="creative"><b>Creative</b><span>Visuals and ad assets</span></button>
+          <button type="button" class="at-node" data-r="ads"><b>Media buyer</b><span>Paid campaigns</span></button>
+          <button type="button" class="at-node" data-r="replies"><b>Replies</b><span>Email and WhatsApp</span></button>
+        </div>
+        <div class="at-loop" aria-hidden="true"><span>&#8635; Peer review: each output checked by a second agent</span></div>
+        <p class="label at-hint">Hover or tap an agent to see its job</p>
+      </div>
+      <aside class="at-panel" aria-live="polite">
+        <p class="label" data-at="tag"></p>
+        <h3 data-at="name"></h3>
+        <p class="at-does" data-at="does"></p>
+        <dl>
+          <div><dt class="label">Starts when</dt><dd data-at="when"></dd></div>
+          <div><dt class="label">Hands off to</dt><dd data-at="to"></dd></div>
+        </dl>
+        <p class="at-built label">Built on <b class="at-platform">Grok</b></p>
+      </aside>
+    </div>
+    <div class="at-steps">
+      <div><span class="n">01 / Trigger</span><h4>Work starts on its own</h4><p>An outreach email reply, a WhatsApp message or the clock, like a new SEO post every Monday morning.</p></div>
+      <div><span class="n">02 / Delegate</span><h4>The manager assigns it</h4><p>It picks the right specialist, sets the task and follows up until it's done.</p></div>
+      <div><span class="n">03 / Review</span><h4>Checked, then approved</h4><p>A second agent reviews the work and sends it back for changes if needed. Then it comes to me for a yes.</p></div>
+      <div><span class="n">04 / Learn</span><h4>Mistakes get written down</h4><p>Each agent keeps a lessons file and reads it before its next task, so the same mistake doesn't happen twice.</p></div>
+    </div>
+  </div>
+  <script>
+  (function(){
+    var D={
+      me:{name:'Abdel',tag:'The human in the loop',does:'Sets the goals and approves anything that goes out. Nothing is published or sent without a yes.',when:'The manager agent asks for approval',to:'Feedback the agents save to their lessons files'},
+      mgr:{name:'Manager agent',tag:'Assigns and follows up',does:'Turns goals into tasks, picks the right specialist, chases progress and pulls the work together. It checks in on its own schedule instead of waiting to be asked.',when:'A goal from me, a new message or its own 24/7 check-ins',to:'Tasks to the specialists, finished work to me for approval'},
+      seo:{name:'SEO agent',tag:'Search and content',does:'Finds keyword gaps and writes SEO posts using Search Console, GA4 and SE Ranking data, then saves them to the CMS.',when:'Every Monday morning',to:'A second agent for review, then me for approval'},
+      social:{name:'Social agent',tag:'Posts and calendar',does:'Turns the content plan into social posts and captions.',when:'A task from the manager',to:'The creative agent for visuals, then review'},
+      creative:{name:'Creative agent',tag:'Visuals and ad assets',does:'Builds the images and ad variations the other agents ask for.',when:'A brief from the social, SEO or media buyer agent',to:'Whoever asked, after a review'},
+      ads:{name:'Media buyer agent',tag:'Paid campaigns',does:'Watches campaign numbers and proposes budget and creative changes.',when:'A task from the manager',to:'Me for approval before anything changes'},
+      replies:{name:'Replies agent',tag:'Email and WhatsApp',does:'Answers every outreach email reply and WhatsApp message. It checks HubSpot first to see if the person is a new or existing contact.',when:'Every incoming reply',to:'HubSpot, with anything unusual sent up for approval'}
+    };
+    var box=document.getElementById('agent-team');if(!box)return;
+    var nodes=[].slice.call(box.querySelectorAll('.at-node')),f={};
+    [].slice.call(box.querySelectorAll('[data-at]')).forEach(function(e){f[e.dataset.at]=e});
+    var panel=box.querySelector('.at-panel'),cur='mgr';
+    function show(k){var d=D[k];if(!d)return;nodes.forEach(function(n){n.classList.toggle('on',n.dataset.r===k)});
+      panel.classList.add('x');setTimeout(function(){for(var p in f)f[p].textContent=d[p];panel.classList.remove('x')},cur===k?0:160);cur=k}
+    nodes.forEach(function(n){var k=n.dataset.r;n.addEventListener('mouseenter',function(){show(k)});n.addEventListener('focus',function(){show(k)});n.addEventListener('click',function(){show(k)})});
+    show('mgr');
+  })();
+  </script>
+</section>
+<section id="engine"><div class="wrap"><div class="sec-head"><div><p class="eyebrow">The system it feeds</p><h2 style="margin-top:16px">One lead engine, <em>five sources.</em></h2></div><p class="lede">Every source lands in HubSpot with a source, a nurture path and an owner.</p></div><p class="label" style="margin-bottom:14px">The lead engine I run</p>
     <div class="engine" aria-label="Lead engine diagram">
       <div class="col">
         <div class="src">Cold email <span>Apollo &middot; Instantly</span></div>
