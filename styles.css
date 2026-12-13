@@ -1338,7 +1338,7 @@ footer span{color:#FFFFFF}
 .ag-card .eyebrow{color:#BAB6AE}
 .ag-card .at-badge{background:#fff;color:var(--ink)}
 .ag-card h3{font-size:clamp(32px,4.2vw,58px);margin-top:16px}
-.ag-card h3 em{color:var(--orange)}
+.ag-card h3 em{color:var(--ink)}
 .ag-txt>p:not(.eyebrow){margin-top:16px;color:#DAD6CE;max-width:46ch}
 .ag-go{display:inline-flex;gap:10px;margin-top:24px;font-weight:700;border-bottom:2px solid var(--orange);padding-bottom:4px}
 .ag-go b{transition:transform .25s}
