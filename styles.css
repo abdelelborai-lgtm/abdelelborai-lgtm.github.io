@@ -1329,3 +1329,29 @@ footer span{color:#FFFFFF}
   .ac-ops{border-left:0;border-top:1px solid var(--line)}
 }
 @media (prefers-reduced-motion:reduce){.ac-msg{animation:none}.ac-live{animation:none}}
+
+/* Nav badge + home agent band */
+.nav-new{display:inline-block;margin-left:6px;font-size:9.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--orange);color:var(--ink);padding:2px 5px;vertical-align:2px;line-height:1.3}
+.ag-band{padding:0 0 clamp(56px,7vw,96px)}
+.ag-card{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,56px);align-items:center;text-decoration:none;color:#fff;background:var(--ink);padding:clamp(26px,4vw,52px);border:1.5px solid var(--ink);transition:transform .3s,box-shadow .3s}
+.ag-card:hover{transform:translate(-4px,-4px);box-shadow:8px 8px 0 var(--orange)}
+.ag-card .eyebrow{color:#BAB6AE}
+.ag-card .at-badge{background:#fff;color:var(--ink)}
+.ag-card h3{font-size:clamp(32px,4.2vw,58px);margin-top:16px}
+.ag-card h3 em{color:var(--orange)}
+.ag-txt>p:not(.eyebrow){margin-top:16px;color:#DAD6CE;max-width:46ch}
+.ag-go{display:inline-flex;gap:10px;margin-top:24px;font-weight:700;border-bottom:2px solid var(--orange);padding-bottom:4px}
+.ag-go b{transition:transform .25s}
+.ag-card:hover .ag-go b{transform:translateX(5px)}
+.ag-chat{background:#F5F3EE;color:var(--ink);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.ag-m{display:flex;gap:10px;align-items:flex-end;max-width:92%;opacity:0;transform:translateY(10px);animation:agm 12s infinite}
+.ag-m:nth-child(2){animation-delay:1.6s}.ag-m:nth-child(3){animation-delay:3.2s}.ag-m:nth-child(4){animation-delay:4.8s}
+@keyframes agm{0%{opacity:0;transform:translateY(10px)}6%,85%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
+.ag-m p{background:#fff;border:1px solid rgba(14,14,14,.14);padding:9px 12px;border-radius:12px 12px 12px 4px;font-size:13.5px;line-height:1.4}
+.ag-m p b{display:block;font-size:11.5px;color:#57544E;margin-bottom:2px}
+.ag-m u{text-decoration:none;color:#1E3BEB;font-weight:600}
+.ag-m.me{align-self:flex-end}
+.ag-m.me p{background:var(--ink);color:#fff;border-color:var(--ink);border-radius:12px 12px 4px 12px}
+.ag-m.me p b{color:#BAB6AE}
+@media (max-width:860px){.ag-card{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.ag-m{animation:none;opacity:1;transform:none}}
