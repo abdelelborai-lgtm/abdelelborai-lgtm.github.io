@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261213f">
+<link rel="stylesheet" href="styles.css?v=20261217f">
 </head>
 <body class="sub">
 <div class="progress" aria-hidden="true"></div>
@@ -49,7 +49,7 @@
     <div class="facts"><span class="chip">Meta Ads</span><span class="chip">Google Ads</span><span class="chip">LinkedIn Ads</span><span class="chip">Lead gen</span><span class="chip">Creative testing</span><span class="chip">GTM &amp; Pixel</span></div>
     <div class="grid4 phero-kpis"><div class="mini-stat"><div class="big">4.2x</div><p>Average ROAS</p><small>Meta &amp; Google accounts</small></div><div class="mini-stat"><div class="big">23.2M</div><p>Meta impressions</p><small>Top 10 campaigns, 2026</small></div><div class="mini-stat"><div class="big">8.4%</div><p>Google Search CTR</p><small>Oct 2026</small></div><div class="mini-stat"><div class="big">$20K+</div><p>Monthly spend</p><small>Meta, Google, LinkedIn combined</small></div></div>
   </div>
-</header><div class="lp-top"><div class="wrap"><a href="#pages"><b>New</b> Landing Page Case Studies <span aria-hidden="true">&darr;</span></a><span>Three pages I built, with screenshots and the decisions behind them.</span></div></div><section id="media" class="sec-dark">
+</header><div class="lp-top"><div class="wrap"><a href="#ad-researcher"><b>New</b> Ad Researcher, a tool I built <span aria-hidden="true">&darr;</span></a><span>Turns 141 competitor ads into patterns worth testing.</span></div></div><div class="lp-top"><div class="wrap"><a href="#pages"><b>New</b> Landing Page Case Studies <span aria-hidden="true">&darr;</span></a><span>Three pages I built, with screenshots and the decisions behind them.</span></div></div><section id="media" class="sec-dark">
   <div class="wrap">
     <div class="sec-head">
       <div><p class="eyebrow">Media buying</p><h2 style="margin-top:16px">Ads Manager, <em>straight from the accounts.</em></h2></div>
@@ -150,7 +150,68 @@
 <div><span class="k">01</span><div><h4>Cost per qualified lead over CTR</h4><p>A 3% CTR with bad leads loses to a 1.5% ad that brings customers. Every campaign is judged on qualified leads, not clicks.</p></div></div>
 <div><span class="k">02</span><div><h4>LinkedIn first for business owners</h4><p>For an M&amp;A advisory, LinkedIn reaches owners by title, industry and company size. Google Search came in a later phase, now at 8.4% CTR.</p></div></div>
 <div><span class="k">03</span><div><h4>Instant forms and daily budget shifts</h4><p>Short Meta instant forms and budget moved to winning variants every day. That is how the UK campaign landed &pound;7.90 per lead, 35% below similar ad sets.</p></div></div>
-</div></div></section><section id="pages" class="lp-sec"><div class="wrap">
+</div></div></section><section id="ad-researcher" class="ar-sec"><div class="wrap">
+<p class="eyebrow">Media buying / A tool I built</p>
+<h2 class="ar-h">I built the machine that <em>reads competitor ads.</em></h2>
+<p class="ar-lede">Ad Researcher archives a competitor set, labels every ad by format, hook and offer, and shows which ones kept running the longest. It runs on my own computer, and I use it to decide what to test next.</p>
+<div class="ar-stats">
+<div><b>141</b><span>ads in one archive</span></div>
+<div><b>58 &rarr; 35</b><span>graphic ads collapsed into unique creatives</span></div>
+<div><b>132 days</b><span>typical run of the longest-running format</span></div>
+<div><b>3</b><span>signals per pattern: format, hook, offer</span></div></div>
+
+<figure class="ar-shot"><a class="ar-open" href="img/ar-archive.webp" target="_blank" rel="noopener"><img src="img/ar-archive.webp" width="1600" height="906" alt="Ad Researcher dashboard: the ad archive, a chart of how many days each creative ran, and a Patterns worth testing panel saying Graphic is the format that ran the longest" loading="lazy"></a>
+<figcaption>The dashboard on a real run. Archive on the left, run time in the middle, patterns worth testing on the right. Tap to zoom.</figcaption></figure>
+
+<div class="ar-flow" role="list">
+<div role="listitem"><i>1</i><b>Archive</b><span>Every ad, paged and filterable by format and hook.</span></div>
+<div role="listitem"><i>2</i><b>Measure</b><span>Each creative plotted by days it ran. Further right, longer.</span></div>
+<div role="listitem"><i>3</i><b>Compare</b><span>Formats side by side on share that ran 60+ days.</span></div>
+<div role="listitem"><i>4</i><b>Test</b><span>Each pattern ends in a "Try this" for the next creative.</span></div></div>
+
+<div class="ar-lab" id="ar-lab">
+<div class="ar-lab-head"><p class="ar-k">Try it: compare by format</p><div class="ar-toggle" role="group" aria-label="Count by"><button type="button" class="on" data-by="ads" aria-pressed="true">Ads</button><button type="button" data-by="creatives" aria-pressed="false">Unique creatives</button></div></div>
+<div class="ar-lab-body"><ul class="ar-bars" id="ar-bars"></ul><div class="ar-panel" id="ar-panel" aria-live="polite"></div></div>
+<p class="ar-src">Figures from the tool's own Compare by Format view on the run above.</p></div>
+
+<figure class="ar-shot ar-shot2"><a class="ar-open" href="img/ar-compare.webp" target="_blank" rel="noopener"><img src="img/ar-compare.webp" width="1600" height="854" alt="Ad Researcher compare by format view showing Graphic, Creator demo, Testimonial, Unknown, Talking head and Mixed with the share of ads that ran 60 days or more" loading="lazy"></a>
+<figcaption>The real Compare by Format view the widget above is built from.</figcaption></figure>
+
+<div class="ar-why"><p class="ar-k">How I use it</p>
+<p>Run time is my proxy for what works. The archive shows how long an ad ran and keeps spend and results hidden, so each pattern becomes a test to run in my own account. Last step: a brief for the next creative, built from the format, hook and offer that held up longest.</p>
+<a class="ar-cta" href="#contact">Want a live walkthrough? Get in touch <span aria-hidden="true">&rarr;</span></a></div>
+</div></section><script>
+(function(){
+  var D=[
+   {n:'Graphic',ads:58,cr:35,br:'17 brands',ran:'58 of 58',x:['Typical run: 132 days','Hook: frustration, 19 of 58','Offer: free resource, 27 of 58'],t:'The tool says: make one benefit readable at a glance, and keep the product and next step in the same frame.'},
+   {n:'Creator demo',ads:8,cr:8,br:'2 brands',ran:'8 of 8'},
+   {n:'Testimonial',ads:7,cr:7,br:'2 brands',ran:'7 of 7'},
+   {n:'Unknown',ads:6,cr:6,br:'4 brands',ran:'6 of 6'},
+   {n:'Talking head',ads:5,cr:5,br:'4 brands',ran:'5 of 5'},
+   {n:'Mixed',ads:1,cr:1,br:'',ran:'1 of 1'}
+  ];
+  var by='ads',sel=0,bars=document.getElementById('ar-bars'),panel=document.getElementById('ar-panel');
+  if(!bars||!panel) return;
+  function draw(){
+    var key=by==='ads'?'ads':'cr',max=0;D.forEach(function(d){if(d[key]>max)max=d[key]});
+    bars.innerHTML='';
+    D.forEach(function(d,i){
+      var li=document.createElement('li'),b=document.createElement('button');
+      b.type='button'; b.className=i===sel?'on':''; b.setAttribute('aria-pressed',i===sel?'true':'false');
+      b.innerHTML='<span class="ar-n">'+d.n+'</span><span class="ar-track"><span class="ar-fill" style="width:'+Math.max(4,d[key]/max*100)+'%"></span></span><span class="ar-v">'+d[key]+'</span>';
+      b.addEventListener('click',function(){sel=i;draw()});
+      li.appendChild(b); bars.appendChild(li);
+    });
+    var d=D[sel],h='<h3>'+d.n+'</h3><p class="ar-big">100%<small> ran 60+ days</small></p><p class="ar-meta">'+d.ads+(d.ads===1?' ad':' ads')+' · '+d.cr+(d.cr===1?' creative':' creatives')+(d.br?' · '+d.br:'')+' · '+d.ran+'</p>';
+    if(d.x){h+='<ul class="ar-x">'+d.x.map(function(t){return '<li>'+t+'</li>'}).join('')+'</ul><p class="ar-try">'+d.t+'</p>';}
+    panel.innerHTML=h;
+  }
+  [].forEach.call(document.querySelectorAll('.ar-toggle button'),function(b){b.addEventListener('click',function(){
+    by=b.dataset.by; [].forEach.call(document.querySelectorAll('.ar-toggle button'),function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')}); draw();
+  })});
+  draw();
+})();
+</script><section id="pages" class="lp-sec"><div class="wrap">
 <div class="sec-head"><div><p class="eyebrow">Landing Page Case Studies</p><h2 style="margin-top:16px">Landing pages <em>I built</em></h2></div>
 <p class="lede">Three examples of how I turned an offer into a page people could act on, from a confidential seller consultation to an English course signup and a free IT assessment.</p></div>
 <nav class="lp-jump" aria-label="Landing page case studies"><a href="#lp-transworld"><b>01</b> Seller consultation</a><a href="#lp-monglish"><b>02</b> English enrollment</a><a href="#lp-bunker"><b>03</b> IT assessment</a></nav>
@@ -253,6 +314,6 @@
   <button class="nx" type="button" aria-label="Next image">&rsaquo;</button>
   <p class="lbcap"></p>
 </div>
-<script src="app.js?v=20261208"></script>
+<script src="app.js?v=20261217"></script>
 </body>
 </html>
