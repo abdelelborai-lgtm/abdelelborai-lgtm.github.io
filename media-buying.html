@@ -28,7 +28,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261213f">
+<link rel="stylesheet" href="styles.css?v=20261217bf">
 </head>
 <body class="sub">
 <div class="progress" aria-hidden="true"></div>
@@ -49,7 +49,7 @@
     <div class="facts"><span class="chip">Meta Ads</span><span class="chip">Google Ads</span><span class="chip">LinkedIn Ads</span><span class="chip">Lead gen</span><span class="chip">Creative testing</span><span class="chip">GTM &amp; Pixel</span></div>
     <div class="grid4 phero-kpis"><div class="mini-stat"><div class="big">4.2x</div><p>Average ROAS</p><small>Meta &amp; Google accounts</small></div><div class="mini-stat"><div class="big">23.2M</div><p>Meta impressions</p><small>Top 10 campaigns, 2026</small></div><div class="mini-stat"><div class="big">8.4%</div><p>Google Search CTR</p><small>Oct 2026</small></div><div class="mini-stat"><div class="big">$20K+</div><p>Monthly spend</p><small>Meta, Google, LinkedIn combined</small></div></div>
   </div>
-</header><div class="lp-top"><div class="wrap"><a href="#pages"><b>New</b> Landing Page Case Studies <span aria-hidden="true">&darr;</span></a><span>Three pages I built, with screenshots and the decisions behind them.</span></div></div><section id="media" class="sec-dark">
+</header><div class="lp-top"><div class="wrap"><a href="#ad-researcher"><b>New</b> Competitor ad study <span aria-hidden="true">&darr;</span></a><span>141 public ads read, and what kept running past 60 days.</span></div></div><div class="lp-top"><div class="wrap"><a href="#pages"><b>New</b> Landing Page Case Studies <span aria-hidden="true">&darr;</span></a><span>Three pages I built, with screenshots and the decisions behind them.</span></div></div><section id="media" class="sec-dark">
   <div class="wrap">
     <div class="sec-head">
       <div><p class="eyebrow">Media buying</p><h2 style="margin-top:16px">Ads Manager, <em>straight from the accounts.</em></h2></div>
@@ -150,7 +150,69 @@
 <div><span class="k">01</span><div><h4>Cost per qualified lead over CTR</h4><p>A 3% CTR with bad leads loses to a 1.5% ad that brings customers. Every campaign is judged on qualified leads, not clicks.</p></div></div>
 <div><span class="k">02</span><div><h4>LinkedIn first for business owners</h4><p>For an M&amp;A advisory, LinkedIn reaches owners by title, industry and company size. Google Search came in a later phase, now at 8.4% CTR.</p></div></div>
 <div><span class="k">03</span><div><h4>Instant forms and daily budget shifts</h4><p>Short Meta instant forms and budget moved to winning variants every day. That is how the UK campaign landed &pound;7.90 per lead, 35% below similar ad sets.</p></div></div>
-</div></div></section><section id="pages" class="lp-sec"><div class="wrap">
+</div></div></section><section id="ad-researcher" class="ar-sec"><div class="wrap">
+<p class="eyebrow">Media buying / Competitor ad research</p>
+<h2 class="ar-h">141 competitor ads read. <em>Here is what lasted.</em></h2>
+<p class="ar-lede">I ran a competitor ad study with Ad Researcher. It collected 141 public ads, labelled each one by format, hook, angle and offer, and showed which kinds of ad were still running after 60 days. I set it up and ran it with Claude Code, then read the results as a media buyer.</p>
+<div class="ar-stats">
+<div><b>141</b><span>public ads collected</span></div>
+<div><b>110</b><span>unique creatives behind them</span></div>
+<div><b>4</b><span>lenses: format, hook, angle, offer</span></div>
+<div><b>136</b><span>of 141 ads were still running at 60+ days</span></div></div>
+
+<div class="ar-lab" id="ar-lab">
+<div class="ar-lab-head"><p class="ar-k">Try it: pick a lens</p>
+<div class="ar-toggle" id="ar-lens" role="group" aria-label="Lens"><button type="button" class="on" data-l="format" aria-pressed="true">Format</button><button type="button" data-l="hook" aria-pressed="false">Hook</button><button type="button" data-l="offer" aria-pressed="false">Offer</button><button type="button" data-l="angle" aria-pressed="false">Angle</button></div></div>
+<p class="ar-how">Each bar is the share of that group's ads still running at 60+ days. Click a row for the counts.</p>
+<div class="ar-lab-body"><ul class="ar-bars" id="ar-bars"></ul><div class="ar-panel" id="ar-panel" aria-live="polite"></div></div>
+<div class="ar-sort"><button type="button" class="on" data-s="ads" aria-pressed="true">Most ads first</button><button type="button" data-s="low" aria-pressed="false">Lowest survival first</button></div>
+</div>
+
+<div class="ar-find"><p class="ar-k">What stood out</p>
+<div class="ar-find-grid">
+<div><b>55%</b><span>of offer-led hooks lasted 60+ days (6 of 11). Every other hook held at 100%.</span></div>
+<div><b>64%</b><span>of price-angle ads lasted (9 of 14). Performance, trust and convenience angles all held at 100%.</span></div>
+<div><b>84%</b><span>of product-format ads lasted (26 of 31). Graphic ads held at 100% (76 of 76).</span></div></div>
+<p class="ar-note">Most ads here show 100% because I searched for ads that started at least 60 days ago, so the signal is in the exceptions. Samples are small and this shows what lasted, not what performed best. Every pattern is a test to run in my own account, not a verdict.</p></div>
+
+<div class="ar-flow" role="list">
+<div role="listitem"><i>1</i><b>Collect</b><span>Public ads from the Meta Ad Library via Apify.</span></div>
+<div role="listitem"><i>2</i><b>Label</b><span>Each ad tagged by format, hook, angle, offer, proof, objection and call to action.</span></div>
+<div role="listitem"><i>3</i><b>Compare</b><span>Every lens ranked by the share that kept running.</span></div>
+<div role="listitem"><i>4</i><b>Test</b><span>Patterns turn into creative tests for the next campaign.</span></div></div>
+
+<p class="ar-credit">Made with Ad Researcher, an open-source app by Mo Hakim. Ads from the Meta Ad Library via Apify, labelled by Jev (TypeSafe).</p>
+<a class="ar-cta" href="#contact">Want a walkthrough? Get in touch <span aria-hidden="true">&rarr;</span></a>
+</div></section><script>
+(function(){
+  var D={
+   format:[['Graphic',76,53,'26 brands',76],['Product',31,25,'15 brands',26],['Creator demo',12,10,'4 brands',12],['Testimonial',7,7,'2 brands',7],['Unknown',6,6,'4 brands',6],['Talking head',6,6,'4 brands',6],['Mixed',2,2,'',2],['Comparison',1,1,'',1]],
+   hook:[['Frustration',40,34,'16 brands',40],['Result',27,21,'13 brands',27],['Curiosity',22,16,'10 brands',22],['Direct',19,19,'11 brands',19],['Contradiction',17,9,'4 brands',17],['Offer',11,7,'7 brands',6],['Mistake',3,3,'3 brands',3],['Unknown',2,1,'',2]],
+   offer:[['None',67,63,'24 brands',67],['Free resource',35,11,'6 brands',30],['Discount',16,14,'3 brands',16],['Trial',12,12,'5 brands',12],['Course',5,4,'4 brands',5],['Bundle',2,2,'2 brands',2],['Workshop',2,2,'2 brands',2],['Subscription',1,1,'',1],['Guarantee',1,1,'',1]],
+   angle:[['Performance',55,41,'16 brands',55],['Trust',33,23,'11 brands',33],['Convenience',23,22,'8 brands',23],['Price',14,9,'8 brands',9],['Education',8,7,'7 brands',8],['Business growth',6,6,'6 brands',6],['Experience',1,1,'',1],['Unknown',1,1,'',1]]
+  };
+  var lens='format',sort='ads',sel=0,bars=document.getElementById('ar-bars'),panel=document.getElementById('ar-panel');
+  if(!bars||!panel) return;
+  function rows(){var r=D[lens].slice();if(sort==='low')r.sort(function(a,b){return a[4]/a[1]-b[4]/b[1]||b[1]-a[1]});return r;}
+  function pct(r){return Math.round(r[4]/r[1]*100);}
+  function draw(){
+    var r=rows(); if(sel>=r.length)sel=0; bars.innerHTML='';
+    r.forEach(function(x,i){
+      var li=document.createElement('li'),b=document.createElement('button'),p=pct(x);
+      b.type='button'; b.className=(i===sel?'on ':'')+(p<100?'dip':''); b.setAttribute('aria-pressed',i===sel?'true':'false');
+      b.innerHTML='<span class="ar-n">'+x[0]+'</span><span class="ar-track"><span class="ar-fill" style="width:'+Math.max(3,p)+'%"></span></span><span class="ar-v">'+p+'%</span>';
+      b.addEventListener('click',function(){sel=i;draw()}); li.appendChild(b); bars.appendChild(li);
+    });
+    var x=r[sel],p=pct(x);
+    panel.innerHTML='<h3>'+x[0]+'</h3><p class="ar-big">'+p+'%<small> ran 60+ days</small></p><p class="ar-meta">'+x[4]+' of '+x[1]+(x[1]===1?' ad':' ads')+' · '+x[2]+(x[2]===1?' creative':' creatives')+(x[3]?' · '+x[3]:'')+'</p>'+(p<100?'<p class="ar-try">'+(x[1]-x[4])+' of these '+(x[1]-x[4]===1?'ad':'ads')+' stopped before 60 days.</p>':'<p class="ar-try">None of these stopped early.</p>');
+  }
+  function toggle(sel2,attr,fn){[].forEach.call(document.querySelectorAll(sel2),function(b){b.addEventListener('click',function(){
+    [].forEach.call(document.querySelectorAll(sel2),function(x){var on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on?'true':'false')}); fn(b.dataset[attr]); draw();})});}
+  toggle('#ar-lens button','l',function(v){lens=v;sel=0});
+  toggle('.ar-sort button','s',function(v){sort=v;sel=0});
+  draw();
+})();
+</script><section id="pages" class="lp-sec"><div class="wrap">
 <div class="sec-head"><div><p class="eyebrow">Landing Page Case Studies</p><h2 style="margin-top:16px">Landing pages <em>I built</em></h2></div>
 <p class="lede">Three examples of how I turned an offer into a page people could act on, from a confidential seller consultation to an English course signup and a free IT assessment.</p></div>
 <nav class="lp-jump" aria-label="Landing page case studies"><a href="#lp-transworld"><b>01</b> Seller consultation</a><a href="#lp-monglish"><b>02</b> English enrollment</a><a href="#lp-bunker"><b>03</b> IT assessment</a></nav>
