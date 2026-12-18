@@ -128,3 +128,16 @@
   hs.addEventListener('click',function(e){if(moved>6){e.stopPropagation();e.preventDefault()}},true);
   hs.addEventListener('keydown',function(e){if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 })();
+
+(function(){
+  var m=document.createElement('div'); m.className='mbar'; m.setAttribute('role','navigation'); m.setAttribute('aria-label','Contact');
+  m.innerHTML='<a href="mailto:abdel.elborai@gmail.com">Email me</a><a href="https://wa.me/201146313118" target="_blank" rel="noopener">WhatsApp</a><a href="Abdelrahman_ElBorai_CV_2026.pdf">CV</a>';
+  document.body.appendChild(m); document.body.classList.add('has-mbar');
+  var contact=document.getElementById('contact'), mb=document.querySelector('.menu-btn'), ticking=false;
+  function upd(){ticking=false;
+    var open=mb&&mb.getAttribute('aria-expanded')==='true', inC=false;
+    if(contact){var r=contact.getBoundingClientRect(); inC=r.top<window.innerHeight*0.85&&r.bottom>0}
+    m.classList.toggle('on',window.scrollY>700&&!inC&&!open)}
+  window.addEventListener('scroll',function(){if(!ticking){ticking=true;requestAnimationFrame(upd)}},{passive:true});
+  if(mb)mb.addEventListener('click',function(){setTimeout(upd,50)}); upd();
+})();

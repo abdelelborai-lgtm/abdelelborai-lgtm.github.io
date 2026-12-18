@@ -8,6 +8,7 @@ Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact
 - [Home](https://abdelelborai-lgtm.github.io/): overview, experience, toolkit, CV download
 - [Leadership & Revenue](https://abdelelborai-lgtm.github.io/leadership.html): team of four, lead engine, weekly CEO reporting, partner program, Saudi market entry
 - [Media Buying](https://abdelelborai-lgtm.github.io/media-buying.html): Meta, Google and LinkedIn Ads with Ads Manager screenshots; landing page case studies at https://abdelelborai-lgtm.github.io/media-buying.html#pages
+- [Ad Researcher](https://abdelelborai-lgtm.github.io/ad-researcher.html): competitor ad study of 191 labelled Meta Ad Library ads, with the live view-only tool, an interactive chart and screens
 - [SEO & AI Search](https://abdelelborai-lgtm.github.io/seo.html): technical audit, keyword rankings, AEO and GEO
 - [AI Automation](https://abdelelborai-lgtm.github.io/ai-automation.html): AI agents, n8n, Zapier, HubSpot lead routing, outbound
 - [Email & CRM](https://abdelelborai-lgtm.github.io/email-crm.html): HubSpot lifecycle, lead scoring, nurture, lead magnets, cold outbound
@@ -21,6 +22,8 @@ Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact
 - SEO sprint, 20 Aug to 30 Sep 2026 (Google Search Console): average position 26.0 to 10.9 in five weeks, weekly impressions 1.7x, 10 non-brand keywords on page one
 - Digital Bunker: +31% conversion to sales-qualified lead after lead scoring and sales handoff changes (funnel-wide result)
 - Content: one reel with 3,000 EGP behind it reached 320K views (Dojo Complex, July 2023)
+
+- Competitor ad study (Ad Researcher, open-source app by Mo Hakim; ads from the Meta Ad Library via Apify, labelled by Jev), 17 to 18 Dec 2026: 195 ads collected, 191 labelled, 41% (78 of 191) of running ads had started 60 or more days ago; contradiction hooks 80% (8 of 10), trial offers 56% (5 of 9), testimonial format 50% (7 of 14); offer-first hooks 19% (3 of 16). Shows what stayed live, not what performed best
 
 ## Landing page case studies
 - Transworld GCC seller consultation page (Google Ads landing page, HubSpot): 74 form submissions, May 2 to June 5, 2025, from 73 contacts all sourced as Paid Search; 11 became leads and 2 became customers; 60 submissions in May 2025 on 505 page views. The form qualifies owners by years in business, revenue, location and headcount before the first call
