@@ -1547,3 +1547,4 @@ table.kw{min-width:0}
 .rv{transform:none!important}}
 #judge .sec-head,#score .sec-head{grid-template-columns:minmax(0,1fr);gap:10px}
 #judge .sec-head .lede,#score .sec-head .lede{justify-self:start;max-width:none}
+.ar-frame iframe{background:#fff url(/img/ar-run.webp) top center/100% auto no-repeat}
