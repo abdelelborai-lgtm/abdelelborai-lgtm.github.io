@@ -5,9 +5,9 @@
 Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact | LinkedIn: https://www.linkedin.com/in/abdelrahman-elborai-319b83185/
 
 ## Portfolio pages
-- [Home](https://abdelelborai-lgtm.github.io/): overview, experience, toolkit, CV download
+- [Home](https://abdelelborai-lgtm.github.io/): role picker (add ?role=manager, paid, seo, automation, crm or content to open on one role), overview, experience, toolkit, CV download
 - [Leadership & Revenue](https://abdelelborai-lgtm.github.io/leadership.html): team of four, lead engine, weekly CEO reporting, partner program, Saudi market entry
-- [Media Buying](https://abdelelborai-lgtm.github.io/media-buying.html): Meta, Google and LinkedIn Ads with Ads Manager screenshots; landing page case studies at https://abdelelborai-lgtm.github.io/media-buying.html#pages
+- [Media Buying](https://abdelelborai-lgtm.github.io/media-buying.html): Meta, Google and LinkedIn Ads with Ads Manager screenshots; landing page case studies at https://abdelelborai-lgtm.github.io/media-buying.html#pages, cost per qualified lead calculator at https://abdelelborai-lgtm.github.io/media-buying.html#judge
 - [Ad Researcher](https://abdelelborai-lgtm.github.io/ad-researcher.html): competitor ad study of 191 labelled Meta Ad Library ads, with the live view-only tool, an interactive chart and screens
 - [SEO & AI Search](https://abdelelborai-lgtm.github.io/seo.html): technical audit, keyword rankings, AEO and GEO
 - [AI Automation](https://abdelelborai-lgtm.github.io/ai-automation.html): AI agents, n8n, Zapier, HubSpot lead routing, outbound
@@ -18,7 +18,7 @@ Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact
 ## Evidence shown on the pages (screenshot or source label on each)
 - Meta lead gen, UK boiler installer, 28 Sep to 26 Oct 2024: 67 leads at 7.90 GBP per lead, 35% below similar ad sets (Meta median 11.85 GBP)
 - Meta awareness, Egypt consumer brands, Feb to Sep 2026: 23.2M impressions at EGP 10 CPM
-- Google Search, Oct 2026: 8.4% click-through rate, 3.96% conversion rate
+- Google Search, 10 to 27 Oct 2026: 8.4% click-through rate (1,542 clicks on 18,454 impressions; US business services median 6.10%, WordStream 2026), EGP 7.51 average CPC, 3.96% conversion rate
 - SEO sprint, 20 Aug to 30 Sep 2026 (Google Search Console): average position 26.0 to 10.9 in five weeks, weekly impressions 1.7x, 10 non-brand keywords on page one
 - Digital Bunker: +31% conversion to sales-qualified lead after lead scoring and sales handoff changes (funnel-wide result)
 - Content: one reel with 3,000 EGP behind it reached 320K views (Dojo Complex, July 2023)
@@ -26,6 +26,6 @@ Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact
 - Competitor ad study (Ad Researcher, open-source app by Mo Hakim; ads from the Meta Ad Library via Apify, labelled by Jev), 17 to 18 Dec 2026: 195 ads collected, 191 labelled, 41% (78 of 191) of running ads had started 60 or more days ago; contradiction hooks 80% (8 of 10), trial offers 56% (5 of 9), testimonial format 50% (7 of 14); offer-first hooks 19% (3 of 16). Shows what stayed live, not what performed best
 
 ## Landing page case studies
-- Transworld GCC seller consultation page (Google Ads landing page, HubSpot): 74 form submissions, May 2 to June 5, 2025, from 73 contacts all sourced as Paid Search; 11 became leads and 2 became customers; 60 submissions in May 2025 on 505 page views. The form qualifies owners by years in business, revenue, location and headcount before the first call
+- Transworld GCC seller consultation page (Google Ads landing page, HubSpot): 74 form submissions, May 2 to June 5, 2025, from 73 contacts all sourced as Paid Search; 11 became leads and 2 became customers; 60 submissions in May 2025 on 505 page views, 11.9% of views (professional services landing page median 6.1%, Unbounce). The form qualifies owners by years in business, revenue, location and headcount before the first call
 - Monglish English enrollment page: Google and LinkedIn campaigns for Egypt and the GCC
 - Digital Bunker 365 free IT assessment page: one offer, one booking action
