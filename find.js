@@ -91,7 +91,7 @@ function match(root){if(root._on)return;root._on=1;var ta=$('textarea',root),out
       '<ul class="mt-list">'+r.yes.map(function(y,i){return '<li'+(i>5?' hidden':'')+'><a href="'+y.u+'"><b>'+esc(y.n)+'</b><span><strong>'+esc(y.l)+'</strong>'+esc(y.p)+'</span><i aria-hidden="true">&rarr;</i></a></li>'}).join('')+'</ul>'+(n>6?'<button type="button" class="mt-more">Show all '+n+'</button>':'')+
       '<p class="mt-l">Best pages for this job</p><div class="mt-pages">'+r.top.map(function(p){return '<a href="'+p.f+'">'+p.t+'</a>'}).join('')+'</div>'+
       '<div class="mt-acts"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/'+X.WA+'?text='+encodeURIComponent(m)+'">WhatsApp me about this job</a><a class="btn ghost" href="mailto:'+X.MAIL+'?subject='+encodeURIComponent('A role that fits your portfolio')+'&body='+encodeURIComponent(m)+'">Email me</a><button type="button" class="btn ghost mt-copy">Copy the list</button></div>';
-    var mo=$('.mt-more',out);mo&&mo.addEventListener('click',function(){var h=$$('.mt-list li[hidden]',out);h.forEach(function(x){x.hidden=false});mo.remove();$('a',h[0]).focus({preventScroll:true})});
+    var mo=$('.mt-more',out);mo&&mo.addEventListener('click',function(){var h=$$('.mt-list li[hidden]',out);h.forEach(function(x){x.hidden=false});$('.mt-list',out).classList.add('all');mo.remove();$('a',h[0]).focus({preventScroll:true})});
     $('.mt-copy',out).addEventListener('click',function(e){X.copy(e.currentTarget,sum(r),'Copied')});
     root.dataset.n=n;if(user)X.track('jd_match',{matched:n})}
   function load(k,user){ex=k;ta.value=EX[k];$$('.mt-ex button',root).forEach(function(b){b.setAttribute('aria-pressed',b.dataset.ex===k)});run(user)}

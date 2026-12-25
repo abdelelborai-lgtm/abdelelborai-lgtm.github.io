@@ -109,6 +109,7 @@ topb&&topb.addEventListener('click',function(){scrollTo({top:0,behavior:RM?'auto
   var q=(location.search.match(/[?&]role=([a-z]+)/)||[])[1],t=tabs.filter(function(x){return x.dataset.role===q})[0];
   sel(t||tabs[0]);
   if(t&&t.dataset.pill){pill.textContent=t.dataset.pill;sub.textContent=t.dataset.sub}
+  if(t){var NM={paid:['paid','page'],seo:['seo'],automation:['out'],crm:['score','nurture'],content:['content']}[q]||[];NM.forEach(function(k){var e=$('#sys [data-n="'+k+'"]');e&&e.classList.add('on')})}
   var c=$('.hm-copy');c&&c.addEventListener('click',function(){var a=$('.hm-tab[aria-selected="true"]');copyText(c,location.origin+location.pathname+'?role='+a.dataset.role,'Link copied')});
   var pairs=$$('.hm-pair');pairs.forEach(function(b){b.addEventListener('click',function(){var k=b.dataset.pair;pairs.forEach(function(x){x.setAttribute('aria-pressed',x===b)});
     $$('[data-pairbox]').forEach(function(x){x.hidden=x.dataset.pairbox!==k});$$('[data-note]').forEach(function(x){x.hidden=x.dataset.note!==k})})});
@@ -154,6 +155,30 @@ $$('.chart-card[data-pts]').forEach(function(c){var pts=JSON.parse(c.dataset.pts
   function show(i){cur=Math.max(0,Math.min(pts.length-1,i));var p=pts[cur];ln.setAttribute('x1',p.x);ln.setAttribute('x2',p.x);ln.style.opacity=1;tip.innerHTML='<b>'+p.v+'</b> '+p.t}
   function at(e){var r=svg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*760,b=0,d=1e9;pts.forEach(function(p,i){var q=Math.abs(p.x-x);if(q<d){d=q;b=i}});show(b)}
   svg.addEventListener('pointermove',at);svg.addEventListener('pointerdown',at);svg.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();show(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1)}})});
+
+/* home: leads moving through the system. Lines are measured from the cards, so it works at any width */
+(function(){var w=$('#sys');if(!w||!w.querySelector('canvas').getContext)return;var c=$('canvas',w),x=c.getContext('2d'),E={},P=[],W,HH,hot=null,D=[],on=true,seen=false,raf=0,last=0;
+  $$('[data-n]',w).forEach(function(e){E[e.dataset.n]=e;['pointerenter','focus'].forEach(function(v){e.addEventListener(v,function(){hot=e.dataset.n;still()})});['pointerleave','blur'].forEach(function(v){e.addEventListener(v,function(){hot=null;still()})})});
+  function box(k){var a=E[k].getBoundingClientRect(),b=w.getBoundingClientRect();return{l:a.left-b.left,r:a.right-b.left,t:a.top-b.top,b:a.bottom-b.top,x:(a.left+a.right)/2-b.left,y:(a.top+a.bottom)/2-b.top}}
+  function path(f,t,p){return{f:f,t:t,p:p}}
+  function measure(){var r=Math.min(2,window.devicePixelRatio||1);W=w.clientWidth;HH=w.clientHeight;c.width=W*r;c.height=HH*r;x.setTransform(r,0,0,r,0,0);var B={};for(var k in E)B[k]=box(k);var wide=B.page.l>B.paid.r;P=[];
+    function hz(f,t,dy){var a=B[f],b=B[t],m=(a.r+b.l)/2;P.push(path(f,t,[a.r,a.y,m,a.y,m,b.y+(dy||0),b.l,b.y+(dy||0)]))}
+    function vt(f,t,dx){var a=B[f],b=B[t],m=(a.b+b.t)/2;P.push(path(f,t,[a.x,a.b,a.x,m,b.x+(dx||0),m,b.x+(dx||0),b.t]))}
+    if(wide){hz('paid','page',-24);hz('seo','page',0);hz('content','page',24);var o=B.out,s=B.score,n=B.nurture;P.push(path('out','score',[o.r,o.y,B.page.r+(s.l-B.page.r)*.9,o.y+6,B.page.r+(s.l-B.page.r)*.45,s.y+38,s.l,s.y+38]));hz('page','score',0);hz('score','pipe',0);P.push(path('score','nurture',[s.x,s.b,s.x,s.b+8,n.x,n.t-8,n.x,n.t]))}
+    else{vt('paid','page',-26);vt('seo','page',10);vt('content','page',-4);vt('out','score',0);hz('page','score',0);P.push(path('score','pipe',[B.score.x,(B.nurture||B.score).b,B.score.x,B.pipe.t-6,B.score.x,B.pipe.t-6,B.score.x,B.pipe.t]))}
+    still()}
+  function at(p,t){var u=1-t,a=u*u*u,b=3*u*u*t,d=3*u*t*t,e=t*t*t;return[a*p[0]+b*p[2]+d*p[4]+e*p[6],a*p[1]+b*p[3]+d*p[5]+e*p[7]]}
+  function lines(){P.forEach(function(q){var h=hot&&(q.f===hot||q.t===hot);x.beginPath();x.moveTo(q.p[0],q.p[1]);x.bezierCurveTo(q.p[2],q.p[3],q.p[4],q.p[5],q.p[6],q.p[7]);x.lineWidth=h?5:3;x.strokeStyle=h?'#FF6A2B':'rgba(255,255,255,.38)';x.stroke()})}
+  function dot(p,g){x.beginPath();x.arc(p[0],p[1],g?6.5:4.5,0,6.283);x.fillStyle=g?'#FF6A2B':'#fff';x.fill();if(g){x.lineWidth=2;x.strokeStyle='#0E0E0E';x.stroke()}}
+  function next(k,cold){return P.filter(function(q){return q.f===k&&(k!=='score'||(cold?q.t==='nurture':q.t==='pipe'))})[0]}
+  function spawn(){var S=P.filter(function(q){return /paid|seo|content|out/.test(q.f)});var q=S[Math.random()*S.length|0];if(q)D.push({q:q,t:0,v:.32+Math.random()*.16,g:false})}
+  function still(){if(raf)return;x.clearRect(0,0,W,HH);lines();if(!D.length)P.forEach(function(q){if(q.t!=='nurture')[.3,.7].forEach(function(t){dot(at(q.p,t),q.f==='score')})});else D.forEach(function(d){dot(at(d.q.p,d.t),d.g)})}
+  function tick(n){raf=requestAnimationFrame(tick);var dt=Math.min(.05,(n-last)/1000||0);last=n;if(D.length<24&&Math.random()<dt*6)spawn();
+    x.clearRect(0,0,W,HH);lines();D=D.filter(function(d){d.t+=d.v*dt*(d.q.t==='nurture'?2:1);if(d.t<1)return true;var k=d.q.t;if(k==='pipe'||k==='nurture')return false;if(k==='page'&&Math.random()<.45)return false;var c2=k==='score'&&Math.random()<.5,m=next(k,c2);if(!m)return false;d.q=m;d.t=0;d.g=k==='score'&&!c2;return true});D.forEach(function(d){dot(at(d.q.p,d.t),d.g)})}
+  function go(){var run=on&&seen&&!document.hidden&&!RM;if(run&&!raf){last=performance.now();raf=requestAnimationFrame(tick)}else if(!run&&raf){cancelAnimationFrame(raf);raf=0;still()}}
+  var b=$('.sys-p');if(RM)b.hidden=true;b.addEventListener('click',function(){on=!on;b.textContent=on?'Pause':'Play';b.setAttribute('aria-pressed',!on);go()});
+  measure();if('ResizeObserver' in window)new ResizeObserver(measure).observe(w);else addEventListener('resize',measure);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(measure);
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e){seen=e[0].isIntersecting;go()}).observe(w);else{seen=true;go()}document.addEventListener('visibilitychange',go);w.addEventListener('click',function(e){var n=e.target.closest('[data-n]');n&&track('system_open',{step:n.dataset.n})})})();
 
 /* leadership: from a revenue target back to the budget */
 (function(){var c=$('#planner');if(!c)return;
