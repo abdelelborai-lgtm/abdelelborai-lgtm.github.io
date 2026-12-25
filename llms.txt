@@ -29,3 +29,10 @@ Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact
 - Transworld GCC seller consultation page (Google Ads landing page, HubSpot): 74 form submissions, May 2 to June 5, 2025, from 73 contacts all sourced as Paid Search; 11 became leads and 2 became customers; 60 submissions in May 2025 on 505 page views, 11.9% of views (professional services landing page median 6.1%, Unbounce). The form qualifies owners by years in business, revenue, location and headcount before the first call
 - Monglish English enrollment page: Google and LinkedIn campaigns for Egypt and the GCC
 - Digital Bunker 365 free IT assessment page: one offer, one booking action
+
+## Interactive tools on the site
+- Job description matcher: https://abdelelborai-lgtm.github.io/#match
+- Revenue to budget planner: https://abdelelborai-lgtm.github.io/leadership.html#plan
+- Lead scoring demo: https://abdelelborai-lgtm.github.io/email-crm.html#score
+- Live audit of this site: https://abdelelborai-lgtm.github.io/seo.html#check
+- Launch film, Arabic and English, 40 seconds: https://abdelelborai-lgtm.github.io/ai-creative.html#film
