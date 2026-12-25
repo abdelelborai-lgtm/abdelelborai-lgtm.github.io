@@ -1286,7 +1286,7 @@ html:not(:has(.onpage)){scroll-padding-top:86px}
 .vid{position:relative;cursor:pointer !important}
 .vm{position:fixed;inset:0;z-index:110;background:rgba(8,8,8,.93);display:none;align-items:center;justify-content:center;padding:14px}
 .vm.open{display:flex}
-.vm-box{width:min(430px,100%);display:flex;flex-direction:column;max-height:100%}
+.vm-box{width:min(430px,100%,calc((100dvh - 130px)*9/16 + 4px));min-width:min(300px,100%);display:flex;flex-direction:column;max-height:100%}
 .vm-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;color:#fff;padding-bottom:10px}
 .vm-x{width:46px;height:46px;background:var(--orange);border:2px solid #fff;font-size:26px;line-height:1;cursor:pointer;color:#0E0E0E}
 .vm-frame{aspect-ratio:9/16;max-height:calc(100vh - 130px);background:#000;border:2px solid #fff}
