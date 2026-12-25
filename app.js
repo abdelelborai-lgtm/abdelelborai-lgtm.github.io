@@ -49,13 +49,12 @@ document.addEventListener('keydown',function(e){if(!openDlg)return;
   var d=document.createElement('div');d.className='vm';d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-label','Video player');
   d.innerHTML='<div class="vm-box"><div class="vm-bar"><b></b><button type="button" class="vm-x" aria-label="Close video">&times;</button></div><div class="vm-frame"></div><a class="vm-alt" href="'+v[0].href+'" target="_blank" rel="noopener">Not loading? Open it in Google Drive</a></div>';
   document.body.appendChild(d);var fr=$('.vm-frame',d);d._onclose=function(){var x=$('video',fr);if(x){x.pause();x.removeAttribute('src');x.load()}fr.innerHTML=''};
-  function play(a,at){var t=a.dataset.title||'Video',own=a.dataset.src;$('.vm-bar b',d).textContent=t;$('.vm-alt',d).href=a.href;$('.vm-alt',d).hidden=!!own;fr.innerHTML='';
+  function play(a){var t=a.dataset.title||'Video',own=a.dataset.src;$('.vm-bar b',d).textContent=t;$('.vm-alt',d).href=a.href;$('.vm-alt',d).hidden=!!own;fr.innerHTML='';
     if(own){var x=document.createElement('video');x.controls=true;x.autoplay=true;x.setAttribute('playsinline','');x.setAttribute('aria-label',t);var im=$('img',a);if(im)x.poster=im.currentSrc||im.src;x.src=own;
-      if(at)x.addEventListener('loadedmetadata',function(){x.currentTime=at},{once:true});fr.appendChild(x);var p=x.play();p&&p.catch(function(){})}
+      fr.appendChild(x);var p=x.play();p&&p.catch(function(){})}
     else fr.innerHTML='<iframe src="https://drive.google.com/file/d/'+a.dataset.video+'/preview" title="'+t+'" allow="autoplay; fullscreen" allowfullscreen></iframe>';
     dlgOpen(d,$('.vm-x',d));track('video_play',{title:t})}
   v.forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();play(a)})});
-  $$('[data-seek]').forEach(function(b){b.addEventListener('click',function(){play(document.getElementById(b.dataset.for),parseFloat(b.dataset.seek))})});
   $('.vm-x',d).addEventListener('click',dlgClose);d.addEventListener('click',function(e){if(e.target===d)dlgClose()});
 })();
 

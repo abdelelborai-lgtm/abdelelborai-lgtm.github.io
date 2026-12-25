@@ -35,4 +35,3 @@ Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact
 - Revenue to budget planner: https://abdelelborai-lgtm.github.io/leadership.html#plan
 - Lead scoring demo: https://abdelelborai-lgtm.github.io/email-crm.html#score
 - Live audit of this site: https://abdelelborai-lgtm.github.io/seo.html#check
-- Launch film, Arabic and English, 40 seconds: https://abdelelborai-lgtm.github.io/ai-creative.html#film

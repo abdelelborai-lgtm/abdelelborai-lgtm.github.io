@@ -1697,25 +1697,8 @@ table.kw{min-width:0}
 .vdur{position:absolute;right:10px;top:10px;z-index:3;background:#0E0E0E;color:#fff;font-size:13px;font-weight:800;padding:4px 8px;font-variant-numeric:tabular-nums}
 .vplay{z-index:3}
 .reel .play,.reel .cap{z-index:2}
-.rf-film{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);background:#0E0E0E;color:#fff;margin:22px 0;border:2px solid #0E0E0E}
-.rf-film-v{position:relative;aspect-ratio:9/16;background:#000}
-.rf-film-t{padding:clamp(20px,3vw,40px);display:flex;flex-direction:column;justify-content:center}
-.rf-film .rf-k{color:#FF6A2B}
-.rf-film h3{font-size:clamp(28px,3.4vw,46px);line-height:1.02;margin-top:8px;color:#fff}
-.rf-film h3 em{color:#fff}
-.rf-film-l{margin-top:12px;font-size:17px;color:#E8E5DE;max-width:52ch}
-.shots{list-style:none;margin:20px 0 0;padding:0;border-top:1px solid #4A4741}
-.shots button{width:100%;display:grid;grid-template-columns:52px 92px minmax(0,1fr);gap:12px;align-items:baseline;text-align:left;font:inherit;color:#fff;background:none;border:0;border-bottom:1px solid #4A4741;padding:13px 4px;cursor:pointer;transition:background .15s,padding .15s}
-.shots button:hover,.shots button:focus-visible{background:#1E1E1E;padding-left:12px}
-.shots i{font-style:normal;font-weight:800;color:#FF6A2B;font-variant-numeric:tabular-nums}
-.shots b{font-weight:800}
-.shots span{font-size:15.5px;color:#DAD6CE}
-@media (max-width:760px){.rf-film{grid-template-columns:minmax(0,1fr)}
-.rf-film-v{aspect-ratio:4/5}
-.shots button{grid-template-columns:44px minmax(0,1fr)}
-.shots span{grid-column:2;margin-top:-8px}}
 @media print{.nav-s,.pal,#match,.au-live{display:none!important}}
-@media (min-width:901px){.cm-strip:not(.ev){grid-template-columns:repeat(3,minmax(0,1.5fr)) repeat(2,minmax(0,1.6fr))}
+@media (min-width:901px){.cm-strip:not(.ev){grid-template-columns:repeat(2,minmax(0,1fr)) repeat(2,minmax(0,1.55fr))}
 .cm-strip:not(.ev) .wide{position:relative}
 .cm-strip:not(.ev) .wide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}}
 @media (hover:none){.pal-f{display:none}}
@@ -1731,3 +1714,5 @@ table.kw{min-width:0}
 .mt-more:hover{background:#fff;color:#0E0E0E}
 @media (max-width:560px){.mt-top{grid-template-columns:auto minmax(0,1fr)}
 .mt-more{width:100%}}
+@media (max-width:900px){.cm-strip:not(.ev){grid-template-columns:1fr 1fr}
+.cm-strip:not(.ev) .wide{grid-column:span 2}}
