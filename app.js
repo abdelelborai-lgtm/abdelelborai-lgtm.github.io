@@ -29,7 +29,7 @@ document.addEventListener('keydown',function(e){if(!openDlg)return;
 
 /* image viewer */
 (function(){var lb=$('#lb');if(!lb)return;
-  var figs=$$('.gal figure:not(.vid) img,.variants figure img,.proof img,.cm-fig:not(.vid) img,.hscroll img,.lp-shot img,.ps-img img,.rf-gal img,.rf-strip img,.rf-views img,.rf-feats img');
+  var figs=$$('.ev-i img,.gal figure:not(.vid) img,.variants figure img,.proof img,.cm-fig:not(.vid) img,.hscroll img,.lp-shot img,.ps-img img,.rf-gal img,.rf-strip img,.rf-views img,.rf-feats img');
   if(!figs.length)return;
   var im=$('img',lb),cap=$('.lbcap',lb),i=0;
   function show(n){i=(n+figs.length)%figs.length;im.src=figs[i].currentSrc||figs[i].src;im.alt=figs[i].alt;cap.textContent=figs[i].alt+'  ('+(i+1)+' of '+figs.length+')'}
@@ -155,6 +155,9 @@ $$('.chart-card[data-pts]').forEach(function(c){var pts=JSON.parse(c.dataset.pts
   function show(i){cur=Math.max(0,Math.min(pts.length-1,i));var p=pts[cur];ln.setAttribute('x1',p.x);ln.setAttribute('x2',p.x);ln.style.opacity=1;tip.innerHTML='<b>'+p.v+'</b> '+p.t}
   function at(e){var r=svg.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*760,b=0,d=1e9;pts.forEach(function(p,i){var q=Math.abs(p.x-x);if(q<d){d=q;b=i}});show(b)}
   svg.addEventListener('pointermove',at);svg.addEventListener('pointerdown',at);svg.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();show(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1)}})});
+
+/* home: circle the number when the screenshot comes into view */
+(function(){var e=$$('.ev');if(!e.length||RM||!('IntersectionObserver' in window))return;e.forEach(function(x){x.classList.add('wait')});var o=new IntersectionObserver(function(l){l.forEach(function(z){if(z.isIntersecting){z.target.classList.remove('wait');o.unobserve(z.target)}})},{threshold:.35});e.forEach(function(x){o.observe(x)})})();
 
 /* home: leads moving through the system. Lines are measured from the cards, so it works at any width */
 (function(){var w=$('#sys');if(!w||!w.querySelector('canvas').getContext)return;var c=$('canvas',w),x=c.getContext('2d'),E={},P=[],W,HH,hot=null,D=[],on=true,seen=false,raf=0,last=0;
