@@ -157,7 +157,7 @@ $$('.chart-card[data-pts]').forEach(function(c){var pts=JSON.parse(c.dataset.pts
   svg.addEventListener('pointermove',at);svg.addEventListener('pointerdown',at);svg.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();show(cur+1)}if(e.key==='ArrowLeft'){e.preventDefault();show(cur-1)}})});
 
 /* home: circle the number when the screenshot comes into view */
-(function(){var e=$$('.ev');if(!e.length||RM||!('IntersectionObserver' in window))return;e.forEach(function(x){x.classList.add('wait')});var o=new IntersectionObserver(function(l){l.forEach(function(z){if(z.isIntersecting){z.target.classList.remove('wait');o.unobserve(z.target)}})},{threshold:.35});e.forEach(function(x){o.observe(x)})})();
+(function(){var e=$$('.ev');if(!e.length||RM||!('IntersectionObserver' in window))return;e.forEach(function(x){x.classList.add('wait')});var o=new IntersectionObserver(function(l){l.forEach(function(z){if(z.isIntersecting){var t=z.target,m=$('img',t),k=function(){t.classList.remove('wait')};o.unobserve(t);if(m.complete)k();else{m.addEventListener('load',k);m.addEventListener('error',k)}}})},{threshold:.35});e.forEach(function(x){o.observe(x)})})();
 
 /* home: leads moving through the system. Lines are measured from the cards, so it works at any width */
 (function(){var w=$('#sys');if(!w||!w.querySelector('canvas').getContext)return;var c=$('canvas',w),x=c.getContext('2d'),E={},P=[],W,HH,hot=null,D=[],on=true,seen=false,raf=0,last=0;
