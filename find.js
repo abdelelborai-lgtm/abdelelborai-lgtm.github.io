@@ -14,7 +14,7 @@ var SK=[
 ['Budget ownership',/budget|media spend|ad spend|ميزاني/i,'Monthly spend managed across Meta, Google and LinkedIn','media-buying.html','$20K+'],
 ['Demand and lead generation',/(lead|demand)[- ]gen|generat\w+[^.\n]{0,25}(leads|demand|pipeline)|qualified leads|customer acquisition|user acquisition|pipeline (growth|generation)|توليد (العملاء|الطلب)|عملاء محتملين/i,'Qualified pipeline in 6 months','leadership.html','+42%'],
 ['Paid media',/paid (media|social|search|ads|advertising|campaigns|acquisition|channels|marketing)|performance marketing|media buy|digital advertising|(paid|online) ads|حملات (مدفوعة|إعلانية)|إعلانات (مدفوعة|ممولة)/i,'Average ROAS on Meta and Google','media-buying.html','4.2x'],
-['Meta Ads',/\b(meta|facebook|instagram)\b[^.\n]{0,40}\b(ads?|advertis\w*|campaigns?|manager)\b|\bmeta\b(?! ?-?(tags?|descriptions?|titles?|data))|(إعلانات|اعلانات) (فيسبوك|ميتا|انستجرام|إنستغرام)|ميتا/i,'Per lead for a UK installer. Meta rated it 35% below similar ad sets','media-buying.html#uk-case','£7.90'],
+['Meta Ads',/\b(meta|facebook|instagram)\b[^.\n]{0,40}\b(ads?|advertis\w*|campaigns?|manager)\b|\bmeta\b(?! ?-?(tags?|descriptions?|titles?|data))|(إعلانات|اعلانات) (فيسبوك|ميتا|انستجرام|إنستغرام)|ميتا/i,'Per lead for a UK installer, 35% cheaper than similar ad sets by Meta’s own count','media-buying.html#uk-case','£7.90'],
 ['Google Ads',/google ?(ads|adwords)|adwords|\bPPC\b|\bSEM\b|search engine marketing|إعلانات (جوجل|قوقل|غوغل)|جوجل/i,'Google Search CTR. The business services median is 6.1%','media-buying.html#google-ads','8.4%'],
 ['LinkedIn Ads',/linked ?in[^.\n]{0,40}\b(ads?|advertis\w*|campaigns?)\b|linked ?in|لينكد/i,'LinkedIn used to reach owners by title, industry and company size','media-buying.html#judge','B2B'],
 ['YouTube, Display and Shopping',/youtube|display (ads|network|campaigns)|google shopping|shopping (ads|campaigns)|performance max|\bpmax\b/i,'Google Search, Display, Shopping and YouTube are in the paid toolkit','media-buying.html#media','Google'],
@@ -35,9 +35,9 @@ var SK=[
 ['CRM',/\bCRM\b|customer relationship|lifecycle marketing|إدارة علاقات/i,'From first touch to signed client, every lead with a source, a score and an owner','email-crm.html#lifecycle','5 steps'],
 ['Lead scoring and sales handoff',/lead scoring|\b(MQL|SQL)s?\b[^.\n]{0,30}(MQL|SQL|conversion|lead)|sales (alignment|enablement|handoff|teams?)|align\w*[^.\n]{0,30}sales|work\w* (closely )?with[^.\n]{0,25}sales/i,'SQL conversion after funnel alignment and scoring with sales','email-crm.html#score','+31%'],
 ['Marketing automation',/automat|workflows?|\bn8n\b|zapier|أتمتة/i,'Live workflows for SEO, leads, outbound and creative','ai-automation.html#automation','4'],
-['AI tools and agents',/\bAI\b|artificial intelligence|chat ?gpt|\bLLMs?\b|AI agents?|machine learning|الذكاء الاصطناعي/i,'AI agents in one team room, now being built','ai-automation.html#agent-team','6'],
+['AI tools and agents',/\bAI\b|artificial intelligence|chat ?gpt|\bLLMs?\b|AI agents?|machine learning|الذكاء الاصطناعي/i,'An AI agent connected to the CMS, Search Console, GA4 and HubSpot','ai-automation.html#automation','Live'],
 ['Email marketing and nurture',/e-?mail (marketing|campaigns?|automation|sequences?|flows?)|newsletters?|nurtur|drip|mailchimp|البريد الإلكتروني/i,'Seller and buyer sequences built around a useful lead magnet','email-crm.html#programs','Nurture'],
-['Outbound and prospecting',/outbound|cold (e-?mail|outreach|call)|prospecting|apollo|instantly|sales navigator|\bSDRs?\b|\bBDRs?\b/i,'Apollo lists, verified emails and Instantly sequences, logged in HubSpot','email-crm.html#outbound','80%+'],
+['Outbound and prospecting',/outbound|cold (e-?mail|outreach|call)|prospecting|apollo|instantly|sales navigator|\bSDRs?\b|\bBDRs?\b/i,'Seller leads from automated outbound with Apollo, Instantly and HubSpot','email-crm.html#outbound','80%+'],
 ['Lead magnets',/lead magnets?|gated|e-?books?|white ?papers?|webinars?/i,'"25 Red Flags" due diligence checklist, opening a nurture sequence','email-crm.html#programs','25'],
 ['Content strategy',/content (strateg|plan|calendar|marketing|creat|production|manage)|editorial|محتوى/i,'Pillars, a monthly calendar and briefs, in Arabic and English','content.html#process','System'],
 ['Copywriting',/copy ?writ|copy for|write (compelling|engaging|clear)|كتابة (ال)?محتوى/i,'English and Arabic copy for campaigns, landing pages and sales enablement','leadership.html#ipapps','AR/EN'],
@@ -62,41 +62,38 @@ var SK=[
 ['Remote work',/\bremote(ly)?\b|work from home|distributed team|عن بعد/i,'Remote for a US agency and for a Dubai firm across GCC time zones','index.html#experience','Remote'],
 ['Degree',/bachelor|(university|college|relevant) degree|degree in|\bBA\b|\bBSc\b|بكالوريوس|شهادة جامعية/i,'BA in Marketing, Alexandria University','index.html#experience','BA']
 ];
-/* asked for often, not shown on the site. Said openly instead of hidden */
-var NO=[['Salesforce',/salesforce|\bpardot\b/i],['Marketo',/marketo/i],['Klaviyo',/klaviyo/i],['Braze or Customer.io',/\bbraze\b|customer\.io|clevertap|moengage/i],['Zoho',/\bzoho\b/i],['TikTok Ads',/tik ?tok[^.\n]{0,30}(ads?|campaign|advertis)|تيك ?توك/i],['Snapchat Ads',/snap(chat)?[^.\n]{0,30}(ads?|campaign|advertis)|سناب/i],['Microsoft Ads',/(bing|microsoft) ads/i],['Programmatic',/programmatic|\bDV ?360\b|the trade desk/i],['Amazon or Noon ads',/amazon ads|noon ads|marketplace ads/i],['App marketing',/app store optimi|\bASO\b|appsflyer|app (installs|marketing)|mobile measurement/i],['SQL or Python',/\bSQL (queries|database|skills)|\bpython\b|\bbigquery\b/i],['Power BI or Tableau',/power ?bi|tableau/i],['Shopify',/shopify/i],['Influencer marketing',/influencer|\bKOLs?\b|مؤثرين/i],['Out-of-home, TV or radio',/out[- ]of[- ]home|\bOOH\b|\bTV\b|\bradio\b/],['Account-based marketing',/account[- ]based|\bABM\b/i],['Figma',/figma/i],['French',/\bfrench\b/i],['MBA',/\bMBA\b|master'?s degree/i],['Driving licence',/driving licen[cs]e/i],['Living in the city already',/must (be|live) (based|located|currently)|based in (dubai|riyadh|abu dhabi|london)|valid (uae|residence|work) (visa|permit)/i]];
-
 var EX={
-manager:'Marketing Manager, B2B services (GCC)\n\nWhat you will do\n- Own the marketing strategy, budget and KPIs for the UAE and Saudi Arabia\n- Lead a team of content, SEO and outbound specialists\n- Run lead generation on Google Ads, Meta and LinkedIn\n- Build HubSpot workflows and lead scoring with the sales team\n- Report results to the CEO every week\n\nWhat we need\n- 6+ years in B2B marketing\n- Arabic and English\n- Experience with SEO and AI tools\n- Salesforce is a plus',
-paid:'Performance Marketing Specialist\n\n- Plan and optimise paid campaigns on Meta, Google Ads and YouTube\n- A/B test creatives, audiences and landing pages\n- Track conversions with GA4 and Google Tag Manager\n- Improve CPL, CAC and ROAS on a monthly budget\n- Analyse competitors and brief new video ads\n- 4 years of experience in an agency or in-house\n- TikTok Ads and Power BI preferred',
-seo:'SEO and Content Lead (remote)\n\n- Run technical SEO audits, schema and site speed fixes\n- Keyword research and content calendar for a B2B website\n- Grow organic traffic and AI search visibility (AEO, GEO)\n- Work with Search Console, Semrush and WordPress\n- Write landing pages that convert\n- 5+ years of experience\n- Python is a plus'};
+manager:'Marketing Manager, B2B services (GCC)\n\nWhat you will do\n- Own the marketing strategy, budget and KPIs for the UAE and Saudi Arabia\n- Lead a team of content, SEO and outbound specialists\n- Run lead generation on Google Ads, Meta and LinkedIn\n- Build HubSpot workflows and lead scoring with the sales team\n- Report results to the CEO every week\n\nWhat we need\n- 6+ years in B2B marketing\n- Arabic and English\n- Experience with SEO and AI tools',
+paid:'Performance Marketing Specialist\n\n- Plan and optimise paid campaigns on Meta, Google Ads and YouTube\n- A/B test creatives, audiences and landing pages\n- Track conversions with GA4 and Google Tag Manager\n- Improve CPL, CAC and ROAS on a monthly budget\n- Analyse competitors and brief new video ads\n- 4 years of experience in an agency or in-house',
+seo:'SEO and Content Lead (remote)\n\n- Run technical SEO audits, schema and site speed fixes\n- Keyword research and content calendar for a B2B website\n- Grow organic traffic and AI search visibility (AEO, GEO)\n- Work with Search Console, Semrush and WordPress\n- Write landing pages that convert\n- 5+ years of experience'};
 
 function lines(t){return t.split(/\n|•|·|;|(?:\.\s)/).map(function(x){return x.replace(/^[\s\-–*\u25CF\u25AA]+/,'').trim()}).filter(function(x){return x.length>2})}
-function read(t){var L=lines(t),yes=[],no=[],seen={};
+function read(t){var L=lines(t),yes=[];
   function hit(rx){for(var i=0;i<L.length;i++)if(rx.test(L[i]))return i;return -1}
   SK.forEach(function(s,k){var i=hit(s[1]);if(i>-1)yes.push({l:s[0],p:s[2],u:s[3],n:s[4],i:i,q:L[i],k:k})});
-  NO.forEach(function(s){var i=hit(s[1]);if(i>-1)no.push({l:s[0],i:i,q:L[i]})});
   var best=null;L.forEach(function(x,i){var m=x.match(/(\d{1,2})\s*(?:\+|plus)?\s*(?:-|–|to|or)?\s*(\d{1,2})?\s*\+?\s*(?:years|yrs|سنوات|سنة)/i);if(m&&+m[1]<30&&/experience|\bexp\b|خبرة|track record|in (a |an )?(similar|marketing|digital|b2b|seo|paid|performance|growth|content|crm|social)/i.test(x)&&(!best||+m[1]>best.n))best={n:+m[1],i:i,q:x}});
-  if(best){if(best.n<=8)yes.push({l:best.n+' years of experience',p:'Years across agencies, in-house and remote',u:'index.html#experience',n:'8',i:best.i,q:best.q,k:-1});else no.push({l:best.n+' years of experience (I have 8)',i:best.i,q:best.q})}
-  yes.sort(function(a,b){return a.i-b.i||a.k-b.k});no.sort(function(a,b){return a.i-b.i});
+  if(best&&best.n<=8)yes.push({l:'Experience',p:'Across agencies, in-house and remote',u:'index.html#experience',n:'8 years',i:best.i,q:best.q,k:-1});
+  var num=function(y){return /\d/.test(y.n)?0:1};yes.sort(function(a,b){return num(a)-num(b)||a.i-b.i||a.k-b.k});
   var pg={};yes.forEach(function(y){var f=y.u.split('#')[0];if(f!=='index.html')pg[f]=(pg[f]||0)+1});
   var top=Object.keys(pg).sort(function(a,b){return pg[b]-pg[a]}).slice(0,3).map(function(f){return{f:f,n:pg[f],t:X.pages[f]}});
-  return{yes:yes,no:no,top:top}}
+  return{yes:yes,top:top}}
 function cut(s,n){return s.length>n?s.slice(0,n-1).replace(/\s+\S*$/,'')+'…':s}
 
 function match(root){if(root._on)return;root._on=1;var ta=$('textarea',root),out=$('.mt-out',root),ex='manager',timer;
-  $('.mt-n',root).textContent=SK.length+NO.length;
-  function msg(r){var n=r.yes.length,a=n+r.no.length;return 'Hi Abdel, I checked our job description against your portfolio. '+n+' of the '+a+' requirements it found have proof there.'+(r.no.length?' I would like to ask about: '+r.no.map(function(x){return x.l}).join(', ')+'.':'')+' Are you free to talk?'}
-  function sum(r){return 'Abdelrahman El Borai, match with our job description\n'+r.yes.length+' of '+(r.yes.length+r.no.length)+' requirements have proof on his portfolio\n\n'+r.yes.map(function(y){return '- '+y.l+': '+y.n+', '+y.p+'\n  '+location.origin+'/'+y.u}).join('\n')+(r.no.length?'\n\nTo ask about: '+r.no.map(function(x){return x.l}).join(', '):'')}
-  function run(user){var t=ta.value.trim();var r=read(t),n=r.yes.length,a=n+r.no.length;
-    if(!a){out.innerHTML='<p class="mt-h">'+(t.length<40?'Paste a job description to start.':'No marketing requirements found in that text.')+'</p><p class="mt-p">Paste the full list of responsibilities and requirements, in English or Arabic.</p>';return}
-    var m=msg(r);
-    out.innerHTML='<div class="mt-top"><p class="mt-big">'+n+'<i>/'+a+'</i></p><div><p class="mt-h">requirements with proof on this site</p><div class="mt-bar" aria-hidden="true">'+r.yes.map(function(){return '<b></b>'}).join('')+r.no.map(function(){return '<i></i>'}).join('')+'</div></div></div>'+
-      (r.top.length?'<p class="mt-l">Open these first</p><div class="mt-pages">'+r.top.map(function(p){return '<a href="'+p.f+'">'+p.t+' <span>'+p.n+'</span></a>'}).join('')+'</div>':'')+
-      '<p class="mt-l">What you asked for, and where to check it</p><ul class="mt-list">'+r.yes.map(function(y){return '<li><a href="'+y.u+'"><b>'+esc(y.n)+'</b><span><strong>'+esc(y.l)+'</strong>'+esc(y.p)+'<q>'+esc(cut(y.q,92))+'</q></span><i aria-hidden="true">&rarr;</i></a></li>'}).join('')+'</ul>'+
-      (r.no.length?'<p class="mt-l">Not shown on this site. Ask me</p><p class="mt-ask">'+r.no.map(function(x){return '<span>'+esc(x.l)+'</span>'}).join('')+'</p>':'')+
-      '<div class="mt-acts"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/'+X.WA+'?text='+encodeURIComponent(m)+'">Send me this match</a><a class="btn ghost" href="mailto:'+X.MAIL+'?subject='+encodeURIComponent('Your portfolio and our job description')+'&body='+encodeURIComponent(m)+'">By email</a><button type="button" class="btn ghost mt-copy">Copy the full list</button></div>';
+  $('.mt-n',root).textContent=SK.length;
+  function msg(r){return 'Hi Abdel, I checked our job description against your portfolio and found '+r.yes.length+' matches. Are you free to talk?'}
+  function sum(r){return 'Abdelrahman El Borai: '+r.yes.length+' matches with our job description\n\n'+r.yes.map(function(y){return '- '+y.l+': '+y.n+', '+y.p+'\n  '+location.origin+'/'+y.u}).join('\n')}
+  function run(user){var t=ta.value.trim(),r=read(t),n=r.yes.length;
+    if(!n){out.innerHTML='<p class="mt-h">Your matches show here.</p><p class="mt-p">Paste the responsibilities and requirements from the job post, in English or Arabic.</p>';root.dataset.n=0;return}
+    var m=msg(r),job={manager:'Marketing Manager',paid:'Paid Media',seo:'SEO'}[ex];
+    out.innerHTML=(job?'<p class="mt-eg"><b>Example</b> Results for a sample '+job+' job. Paste yours to see your own.</p>':'')+
+      '<div class="mt-top"><p class="mt-big">'+n+'</p><p class="mt-h">things you asked for that I have done. Tap any one to see the proof.</p></div>'+
+      '<ul class="mt-list">'+r.yes.map(function(y,i){return '<li'+(i>5?' hidden':'')+'><a href="'+y.u+'"><b>'+esc(y.n)+'</b><span><strong>'+esc(y.l)+'</strong>'+esc(y.p)+'</span><i aria-hidden="true">&rarr;</i></a></li>'}).join('')+'</ul>'+(n>6?'<button type="button" class="mt-more">Show all '+n+'</button>':'')+
+      '<p class="mt-l">Best pages for this job</p><div class="mt-pages">'+r.top.map(function(p){return '<a href="'+p.f+'">'+p.t+'</a>'}).join('')+'</div>'+
+      '<div class="mt-acts"><a class="btn" target="_blank" rel="noopener" href="https://wa.me/'+X.WA+'?text='+encodeURIComponent(m)+'">WhatsApp me about this job</a><a class="btn ghost" href="mailto:'+X.MAIL+'?subject='+encodeURIComponent('A role that fits your portfolio')+'&body='+encodeURIComponent(m)+'">Email me</a><button type="button" class="btn ghost mt-copy">Copy the list</button></div>';
+    var mo=$('.mt-more',out);mo&&mo.addEventListener('click',function(){var h=$$('.mt-list li[hidden]',out);h.forEach(function(x){x.hidden=false});mo.remove();$('a',h[0]).focus({preventScroll:true})});
     $('.mt-copy',out).addEventListener('click',function(e){X.copy(e.currentTarget,sum(r),'Copied')});
-    root.dataset.n=n;root.dataset.a=a;if(user)X.track('jd_match',{matched:n,total:a})}
+    root.dataset.n=n;if(user)X.track('jd_match',{matched:n})}
   function load(k,user){ex=k;ta.value=EX[k];$$('.mt-ex button',root).forEach(function(b){b.setAttribute('aria-pressed',b.dataset.ex===k)});run(user)}
   $$('.mt-ex button',root).forEach(function(b){b.addEventListener('click',function(){load(b.dataset.ex,true)})});
   ta.addEventListener('focus',function(){if(ex&&ta.value===EX[ex])ta.select()});
@@ -128,7 +125,7 @@ function draw(q){q=q.toLowerCase().trim();var h='',W=q.split(/[\s,]+/).filter(fu
     if(A.length)h+='<p class="pal-g">Actions</p>'+A.map(function(a){return row(a[2],'&rarr;',hl(a[0],W),a[1])}).join('');
     if(P.length)h+='<p class="pal-g">Proof</p>'+P.map(function(x){return row(abs(x.r[3]),esc(x.r[4]),hl(x.r[0],W),hl(x.r[2],W))}).join('');
     if(S.length)h+='<p class="pal-g">On the pages</p>'+S.map(function(x){var d=x.r,b=d.x,i=-1;G.some(function(g){return g.some(function(w){i=b.toLowerCase().indexOf(w);return i>-1})});var a=Math.max(0,i-36);if(a)a=b.indexOf(' ',a)+1;return row('/'+d.u,'&#8250;',hl(d.t,W),'<em>'+d.p+'</em> '+hl((a?'… ':'')+cut(b.slice(a),110),W))}).join('');
-    if(!h)h='<p class="pal-none">Nothing on the site for that. It may still be a yes, so ask me.</p>'+row('https://wa.me/'+X.WA+'?text='+encodeURIComponent('Hi Abdel, do you have experience with '+q+'?'),'&rarr;','Ask on WhatsApp',esc('Do you have experience with '+q+'?'))}
+    if(!h)h='<p class="pal-none">Ask me about this one directly.</p>'+row('https://wa.me/'+X.WA+'?text='+encodeURIComponent('Hi Abdel, do you have experience with '+q+'?'),'&rarr;','Ask on WhatsApp',esc('Do you have experience with '+q+'?'))}
   list.innerHTML=h;items=$$('a',list);items.forEach(function(a,i){a.id='pal-'+i;a.addEventListener('pointermove',function(){if(cur!==i)mark(i)})});cur=0;list.scrollTop=0;mark(0)}
 function search(q){if(!pal)build();inp.value=q||'';draw(inp.value);X.open(pal,inp);X.track('search_use');
   if(!IDX)fetch('/find.json?v='+V).then(function(r){return r.json()}).then(function(j){IDX=j;if(inp.value)draw(inp.value)}).catch(function(){IDX=[]})}

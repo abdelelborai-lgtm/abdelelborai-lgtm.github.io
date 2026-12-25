@@ -18,7 +18,7 @@ Contact: see the contact section of https://abdelelborai-lgtm.github.io/#contact
 ## Evidence shown on the pages (screenshot or source label on each)
 - Meta lead gen, UK boiler installer, 28 Sep to 26 Oct 2024: 67 leads at 7.90 GBP per lead, 35% below similar ad sets (Meta median 11.85 GBP)
 - Meta awareness, Egypt consumer brands, Feb to Sep 2026: 23.2M impressions at EGP 10 CPM
-- Google Search, 10 to 27 Oct 2026: 8.4% click-through rate (1,542 clicks on 18,454 impressions; US business services median 6.10%, WordStream 2026), EGP 7.51 average CPC, 3.96% conversion rate
+- Google Search, 10 to 27 Oct 2026: 8.4% click-through rate (1,542 clicks on 18,454 impressions; US business services median 6.10%, WordStream 2026), EGP 7.51 average CPC
 - SEO sprint, 20 Aug to 30 Sep 2026 (Google Search Console): average position 26.0 to 10.9 in five weeks, weekly impressions 1.7x, 10 non-brand keywords on page one
 - Digital Bunker: +31% conversion to sales-qualified lead after lead scoring and sales handoff changes (funnel-wide result)
 - Content: one reel with 3,000 EGP behind it reached 320K views (Dojo Complex, July 2023)
